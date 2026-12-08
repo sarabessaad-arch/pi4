@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TuniAI Handicrafts</title>
+<style>
+:root{--ink:#1d2a35;--soft:#5d6b76;--line:#d9dfe2;--bg:#f6f8f8;--card:#fff;--blue:#17557f;--blue2:#e5eff5;--warn:#8a4b08;--warn2:#fdf1df}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--blue);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:20px;margin:0}header select{font:inherit;padding:5px 8px;border-radius:6px;border:0}
+main{max-width:1060px;margin:auto;padding:20px;display:grid;grid-template-columns:330px 1fr;gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+#drop{display:grid;place-items:center;text-align:center;min-height:210px;border:2px dashed #a9b9c3;border-radius:8px;cursor:pointer;color:var(--soft);overflow:hidden;padding:10px}
+#drop.over,#drop:focus-within{border-color:var(--blue);background:var(--blue2)}#drop img{max-width:100%;max-height:280px;border-radius:5px}
+#photo{position:absolute;opacity:0;width:1px;height:1px}
+label.t{display:block;font-weight:600;margin:14px 0 5px}textarea{width:100%;font:inherit;padding:9px;border:1px solid #a9b9c3;border-radius:7px;resize:vertical}
+.row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}button{font:inherit;font-weight:600;padding:9px 14px;border-radius:7px;border:1px solid var(--blue);background:#fff;color:var(--blue);cursor:pointer}
+button.main{background:var(--blue);color:#fff;flex:1}button:disabled{opacity:.55;cursor:default}button.rec{background:#b3261e;border-color:#b3261e;color:#fff}
+h2{margin:0 0 2px;font-size:26px;line-height:1.25}h3{font-size:16px;margin:22px 0 8px}.soft{color:var(--soft)}.small{font-size:14px}
+.badge{display:inline-block;background:var(--blue2);color:var(--blue);border-radius:6px;padding:3px 9px;font-size:14px;font-weight:600;margin-bottom:8px}
+.note{background:var(--warn2);color:var(--warn);border-radius:7px;padding:9px 12px;margin:10px 0}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:12px 0}dt{color:var(--soft)}dd{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+details{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}summary{cursor:pointer;list-style:none;padding-bottom:8px}summary::-webkit-details-marker{display:none}
+summary img{width:100%;height:150px;object-fit:contain;background:#eef1f2;display:block}summary b,summary span,details>div{display:block;padding:0 10px}summary b{padding-top:8px}details>div{padding-bottom:10px;font-size:14px}
+a{color:var(--blue)}@media(max-width:780px){main{grid-template-columns:1fr;padding:12px}dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:8px}}
+</style>
+</head>
+<body>
+<header><h1>TuniAI <span data-t="module"></span></h1>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="fr">Français</option><option value="ar">العربية</option></select></header>
+<main>
+<form class="card" id="form">
+  <label id="drop"><input type="file" id="photo" accept="image/*"><span id="preview" data-t="drop"></span></label>
+  <label class="t" for="text" data-t="ask"></label>
+  <textarea id="text" rows="3" maxlength="500" dir="auto"></textarea>
+  <div class="row"><button type="button" id="mic"></button><button type="button" id="clear" data-t="clear"></button></div>
+  <p class="soft small" id="recorded" role="status"></p>
+  <div class="row"><button class="main" id="go" data-t="go"></button></div>
+</form>
+<section class="card" id="out" aria-live="polite"></section>
+</main>
+<script>
+const T={
+en:{details:"Visible details",styles:"Closest documented styles",styles_note:"These are possibilities, not an identification.",ceremony:(n,o)=>`Probably for ceremonies or weddings (${n} of the ${o} closest costumes are)`,occasion:"Occasion",garment:"Matched on the garment only, ignoring the person and background.",region_no:"The region cannot be told reliably from a photo of a costume.",module:"Handicrafts",drop:"Choose a photo of a craft object, or drop it here",ask:"Describe it or ask about a craft",clear:"Clear",go:"Identify",mic:"Record voice (English)",stop:"Stop recording",ready:"Voice recording ready.",working:"Looking through the collection…",empty:"Add a photo, a few words or a voice recording. You can combine them.",
+exact:"Catalogue photo recognised",type:"Type of object recognised",category:"Craft family only",textonly:"Found from your words",unknownT:"Not recognised",unknown:"This does not look like one of the eight Tunisian crafts this module knows, so it makes no claim. Try a closer photo of a single object, or name the craft.",
+category_note:"The craft family is clear, but the exact type of object is not.",conf:"Confidence",materials:"Materials",region:"Region",date:"Period",use:"Use",techniques:"Technique",desc:"Description",history:"Historical context",similar:"Most similar documented objects",source:"Source",
+support:(n,o)=>`${n} of ${o} similar documented objects`,nofacts:"The similar objects differ too much to state a material, region or period for yours.",mt:"English text is machine-translated from the French record.",heard:"Heard",conflict:"The photo and your words point to different crafts. The answer relies mainly on the photo.",off:"Your words do not mention a craft this module knows, so they were not used.",others:"Other possibilities",err:"The request failed.",nomic:"The microphone is not available."},
+fr:{details:"Détails visibles",styles:"Styles documentés les plus proches",styles_note:"Ce sont des possibilités, pas une identification.",ceremony:(n,o)=>`Probablement cérémonie ou mariage (${n} des ${o} costumes les plus proches)`,occasion:"Occasion",garment:"Comparaison sur le vêtement seul, sans la personne ni le décor.",region_no:"La région ne peut pas être déterminée de façon fiable sur une photo de costume.",module:"Artisanat",drop:"Choisissez la photo d'un objet artisanal, ou déposez-la ici",ask:"Décrivez l'objet ou posez une question",clear:"Effacer",go:"Identifier",mic:"Enregistrer la voix (français)",stop:"Arrêter",ready:"Enregistrement prêt.",working:"Recherche dans la collection…",empty:"Ajoutez une photo, quelques mots ou un enregistrement vocal. Vous pouvez les combiner.",
+exact:"Photo du catalogue reconnue",type:"Type d'objet reconnu",category:"Famille d'artisanat seulement",textonly:"Trouvé d'après vos mots",unknownT:"Non reconnu",unknown:"Cela ne ressemble à aucun des huit artisanats tunisiens connus du module : il n'affirme donc rien. Essayez une photo plus proche d'un seul objet, ou nommez l'artisanat.",
+category_note:"La famille d'artisanat est claire, mais pas le type exact d'objet.",conf:"Confiance",materials:"Matériaux",region:"Région",date:"Époque",use:"Usage",techniques:"Technique",desc:"Description",history:"Contexte historique",similar:"Objets documentés les plus proches",source:"Source",
+support:(n,o)=>`${n} objets similaires documentés sur ${o}`,nofacts:"Les objets similaires diffèrent trop pour indiquer un matériau, une région ou une époque.",mt:"",heard:"Entendu",conflict:"La photo et vos mots désignent des artisanats différents. La réponse s'appuie surtout sur la photo.",off:"Vos mots ne mentionnent pas un artisanat connu du module ; ils n'ont pas été utilisés.",others:"Autres possibilités",err:"La demande a échoué.",nomic:"Le microphone n'est pas disponible."},
+ar:{details:"تفاصيل ظاهرة",styles:"أقرب الأنماط الموثقة",styles_note:"هذه احتمالات وليست تحديدا مؤكدا.",ceremony:(n,o)=>`على الأرجح للمناسبات أو الأعراس (${n} من أقرب ${o} أزياء)`,occasion:"المناسبة",garment:"تمت المقارنة على اللباس فقط دون الشخص والخلفية.",region_no:"لا يمكن تحديد الجهة بشكل موثوق من صورة اللباس.",module:"الصناعات التقليدية",drop:"اختر صورة لقطعة حرفية أو ضعها هنا",ask:"صف القطعة أو اطرح سؤالا",clear:"مسح",go:"تعرّف",mic:"تسجيل صوتي (عربية أو دارجة)",stop:"إيقاف التسجيل",ready:"التسجيل جاهز.",working:"جار البحث في المجموعة…",empty:"أضف صورة أو بعض الكلمات أو تسجيلا صوتيا، ويمكنك الجمع بينها.",
+exact:"تم التعرف على صورة من الفهرس",type:"تم التعرف على نوع القطعة",category:"عائلة الحرفة فقط",textonly:"نتيجة حسب كلماتك",unknownT:"غير معروف",unknown:"لا يشبه هذا أيا من الحرف التونسية الثماني التي يعرفها النظام، لذلك لا يقدم أي معلومة. جرّب صورة أقرب لقطعة واحدة أو اذكر اسم الحرفة.",
+category_note:"عائلة الحرفة واضحة، لكن نوع القطعة غير مؤكد.",conf:"درجة الثقة",materials:"المواد",region:"الجهة",date:"الفترة",use:"الاستعمال",techniques:"التقنية",desc:"الوصف",history:"السياق التاريخي",similar:"أقرب القطع الموثقة",source:"المصدر",
+support:(n,o)=>`${n} من ${o} قطع موثقة مشابهة`,nofacts:"القطع المشابهة مختلفة كثيرا، فلا يمكن تحديد المادة أو الجهة أو الفترة.",mt:"نصوص السجلات بالفرنسية كما وردت في المصدر.",heard:"ما سُمع",conflict:"الصورة والكلمات تشير إلى حرفتين مختلفتين. تعتمد الإجابة أساسا على الصورة.",off:"كلماتك لا تذكر حرفة يعرفها النظام، لذلك لم تُستعمل.",others:"احتمالات أخرى",err:"فشل الطلب.",nomic:"الميكروفون غير متاح."}};
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+let lang="en",photo=null,voice=null,recorder=null,last=null;
+const t=k=>T[lang][k];
+// Record fields exist in French and (machine-translated) English.
+const f=(r,k)=>lang==="en"&&r[k+"_en"]?.length?r[k+"_en"]:r[k];
+const show=v=>esc(Array.isArray(v)?v.join(", "):v);
+const link=s=>/^https?:/.test(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title);
+const details=r=>["use","materials","techniques","region","date"].filter(k=>r[k]?.length).map(k=>`<dt>${t(k)}</dt><dd dir="auto">${show(f(r,k))}</dd>`).join("");
+const cite=r=>`${t("source")}: ${link(r.source)}${r.source.ref?`, ${esc(r.source.ref)}`:""}`;
+const title=r=>esc(f(r,"name"))+(r.local_name?` (${esc(r.local_name)})`:"");
+function labels(){document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-t]").forEach(e=>{if(e.id!=="preview"||!photo)e.textContent=t(e.dataset.t)});
+ $("#mic").textContent=t(recorder?"stop":"mic");$("#recorded").textContent=voice?t("ready"):"";last?render(last):$("#out").innerHTML=`<p class="soft">${t("empty")}</p>`}
+function setPhoto(file){if(!file?.type.startsWith("image/"))return;photo=file;const i=new Image;i.alt="";i.src=URL.createObjectURL(file);$("#preview").replaceChildren(i)}
+function render(d){last=d;let h="";
+ if(d.heard)h+=`<p class="soft" dir="auto">${t("heard")}: “${esc(d.heard.text)}”</p>`;
+ if(d.warnings.includes("photo_text_conflict"))h+=`<p class="note">${t("conflict")}</p>`;
+ if(d.warnings.includes("text_not_about_crafts")&&d.inputs.includes("photo"))h+=`<p class="note">${t("off")}</p>`;
+ if(d.level==="unknown"){$("#out").innerHTML=h+`<h2>${t("unknownT")}</h2><p>${t("unknown")}</p>`;return}
+ const words=!d.inputs.includes("photo"),cat=d.category[lang],kind=d.type&&(lang==="ar"?`${cat} – ${d.type.fr}`:d.type[lang]);
+ h+=`<span class="badge">${t(words?"textonly":d.level)}</span><h2 dir="auto">${d.record?title(d.record):esc(kind||cat)}</h2><p class="soft">${kind||d.record?esc(cat):""}`;
+ if(!words)h+=`${kind||d.record?" · ":""}${t("conf")} ${Math.min(99,Math.round(d.guesses[0].p*100))}%`;h+="</p>";
+ if(d.level==="category"){h+=`<p>${t("category_note")}</p>`;const o=d.guesses.slice(1).filter(g=>g.p>.08);if(o.length&&!words)h+=`<p class="soft">${t("others")}: ${o.map(g=>`${esc(g[lang])} ${Math.round(g.p*100)}%`).join(", ")}</p>`}
+ if(d.record){h+=`<dl>${details(d.record)}</dl>`;if(d.record.description)h+=`<p dir="auto">${show(f(d.record,"description"))}</p>`;h+=`<p class="soft small">${cite(d.record)}</p>`}
+ let rows="";
+ if(d.details.length)rows+=`<dt>${t("details")}</dt><dd>${d.details.map(x=>esc(x[lang])).join(", ")}</dd>`;
+ if(d.ceremony)rows+=`<dt>${t("occasion")}</dt><dd>${t("ceremony")(d.ceremony.support,d.ceremony.of)}</dd>`;
+ const costume=d.category.id==="costumes"&&!words;
+ if(d.facts)rows+=["materials","region","date"].filter(k=>d.facts[k].length&&!(costume&&k==="region")).map(k=>`<dt>${t(k)}</dt><dd>${d.facts[k].map(v=>{
+   const r=d.similar.find(r=>[].concat(r[k]).includes(v.value)),en=r&&r[k+"_en"]&&[].concat(r[k+"_en"])[[].concat(r[k]).indexOf(v.value)],name=lang==="en"&&en||v.value;
+   return`${esc(name)} <span class="soft small">(${t("support")(v.support,v.of)})</span>`}).join("<br>")}</dd>`).join("");
+ if(d.styles.length)rows+=`<dt>${t("styles")}</dt><dd dir="auto">${d.styles.map(x=>title(x)+(x.region&&!x.name.toLowerCase().includes(x.region.toLowerCase())?`, ${esc(x.region)}`:"")).join("<br>")}<br><span class="soft small">${t("styles_note")}${costume?" "+t("region_no"):""}</span></dd>`;
+ h+=rows?`<dl>${rows}</dl>`:d.facts?`<p>${t("nofacts")}</p>`:"";
+ if(d.garment_only)h+=`<p class="soft small">${t("garment")}</p>`;
+ if(d.context.length)h+=`<h3>${t("history")}</h3>`+d.context.map(c=>`<p dir="auto">${esc(lang==="en"?c.en:c.fr)} <span class="soft small"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a></span></p>`).join("");
+ h+=`<h3>${t("similar")}</h3><div class="grid">`+d.similar.map(r=>`<details><summary><img loading="lazy" alt="" src="/api/reference/${encodeURIComponent(r.id)}"><b dir="auto">${title(r)}</b><span class="soft small">${esc(r.region)}</span></summary><div><dl style="grid-template-columns:1fr;gap:0">${details(r)}</dl>${r.description?`<p dir="auto">${show(f(r,"description"))}</p>`:""}<p class="soft">${cite(r)}</p></div></details>`).join("")+"</div>";
+ if(t("mt"))h+=`<p class="soft small">${t("mt")}</p>`;$("#out").innerHTML=h}
+$("#lang").onchange=e=>{lang=e.target.value;labels()};
+$("#photo").onchange=e=>setPhoto(e.target.files[0]);
+["dragover","dragleave","drop"].forEach(n=>$("#drop").addEventListener(n,e=>{e.preventDefault();$("#drop").classList.toggle("over",n==="dragover");if(n==="drop")setPhoto(e.dataTransfer.files[0])}));
+$("#clear").onclick=()=>{photo=voice=last=null;$("#form").reset();labels()};
+$("#mic").onclick=async()=>{if(recorder){recorder.stop();return}
+ try{const s=await navigator.mediaDevices.getUserMedia({audio:true}),parts=[];recorder=new MediaRecorder(s);recorder.ondataavailable=e=>parts.push(e.data);
+  recorder.onstop=()=>{voice=new Blob(parts,{type:recorder.mimeType});s.getTracks().forEach(x=>x.stop());recorder=null;$("#mic").classList.remove("rec");$("#mic").textContent=t("mic");$("#recorded").textContent=t("ready")};
+  recorder.start();$("#mic").classList.add("rec");$("#mic").textContent=t("stop")}catch{$("#recorded").textContent=t("nomic")}};
+$("#form").onsubmit=async e=>{e.preventDefault();const b=new FormData;if(photo)b.append("photo",photo);if(voice)b.append("audio",voice,"voice.webm");b.append("text",$("#text").value);b.append("lang",lang);
+ $("#go").disabled=true;$("#out").innerHTML=`<p class="soft">${t("working")}</p>`;
+ try{const r=await fetch("/api/ask",{method:"POST",body:b}),d=await r.json();if(!r.ok)throw Error(typeof d.detail==="string"?d.detail:t("err"));render(d)}
+ catch(x){last=null;$("#out").innerHTML=`<p class="note">${esc(x.message||t("err"))}</p>`}$("#go").disabled=false};
+labels();
+</script>
+</body></html>

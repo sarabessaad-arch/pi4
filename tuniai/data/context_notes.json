@@ -1,0 +1,18 @@
+[
+  {"id": "sejnane", "match": {"category": ["pottery_ceramics"], "text": "sejnane|sedjenane"},
+   "en": "The pottery skills of the women of Sejnane were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2018.",
+   "fr": "Les savoir-faire liés à la poterie des femmes de Sejnane sont inscrits depuis 2018 sur la Liste représentative du patrimoine culturel immatériel de l'humanité (UNESCO).",
+   "source": "UNESCO Intangible Cultural Heritage", "url": "https://ich.unesco.org/en/RL/the-pottery-of-sejnane-women-01406"},
+  {"id": "qallaline", "match": {"category": ["pottery_ceramics"], "text": "qallalin"},
+   "en": "The Qallaline potters' district of Tunis gave its name to the decorated tiles characteristic of Tunisian architecture in the 17th and 18th centuries.",
+   "fr": "Le quartier des potiers de Qallaline, à Tunis, a donné son nom aux carreaux décorés caractéristiques de l'architecture tunisienne des XVIIe et XVIIIe siècles.",
+   "source": "Wikipedia, Qallalin tiles", "url": "https://en.wikipedia.org/wiki/Qallalin_tiles"},
+  {"id": "metal_engraving", "match": {"category": ["metalwork", "jewelry"], "text": "grav[ée]|cisel[ée]"},
+   "en": "Engraving on gold, silver and copper was inscribed by UNESCO in 2023 as a shared heritage of ten countries, including Tunisia.",
+   "fr": "La gravure sur métaux (or, argent et cuivre) est inscrite par l'UNESCO depuis 2023 comme patrimoine partagé par dix pays, dont la Tunisie.",
+   "source": "UNESCO Intangible Cultural Heritage", "url": "https://ich.unesco.org/en/RL/1951"},
+  {"id": "date_palm", "match": {"category": ["basketry"], "text": "palm"},
+   "en": "Knowledge and practices linked to the date palm, shared by several countries including Tunisia, were first inscribed by UNESCO in 2019.",
+   "fr": "Les connaissances et pratiques liées au palmier dattier, partagées par plusieurs pays dont la Tunisie, ont été inscrites par l'UNESCO pour la première fois en 2019.",
+   "source": "List of Intangible Cultural Heritage elements in Tunisia", "url": "https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Tunisia"}
+]

@@ -4,3 +4,8 @@ __pycache__/
 Thumbs.db
 *.tmp
 .ipynb_checkpoints/
+
+.venv/
+artifacts/
+external/imagenette2-160/
+.pytest_cache/

@@ -1,0 +1,16 @@
+# Install PyTorch first (GPU build):
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+transformers>=4.50,<5
+sentencepiece
+protobuf
+pandas
+pillow
+scikit-learn
+scipy
+joblib
+fastapi
+uvicorn[standard]
+python-multipart
+faster-whisper
+pytest
+httpx

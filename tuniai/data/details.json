@@ -1,0 +1,18 @@
+[
+{"id":"embroidery","categories":["costumes","carpets_textiles"],"text":"brod","yes":"an embroidered garment","no":"a plain garment without embroidery","en":"embroidery","fr":"broderies","ar":"تطريز"},
+{"id":"gold_thread","categories":["costumes","carpets_textiles"],"text":"fils? d'or|dor[ée]|filé or|lame d'or|métalli|fils? d'argent","yes":"a garment decorated with gold metallic embroidery","no":"a garment without any gold","en":"gold or silver metallic thread","fr":"fils métalliques dorés ou argentés","ar":"خيوط ذهبية أو فضية"},
+{"id":"sequins","categories":["costumes","carpets_textiles"],"text":"paillette","yes":"a garment covered with shiny sequins","no":"a garment without sequins","en":"sequins","fr":"paillettes","ar":"ترتر"},
+{"id":"stripes","categories":["costumes","carpets_textiles"],"text":"ray[ée]|rayure|bandes","yes":"a striped fabric","no":"a plain fabric without stripes","en":"stripes or bands","fr":"rayures ou bandes","ar":"خطوط أو أشرطة"},
+{"id":"fringes","categories":["costumes","carpets_textiles"],"text":"frange|pompon|gland","yes":"a textile with fringes or tassels","no":"a textile without fringes","en":"fringes or tassels","fr":"franges ou pompons","ar":"أهداب"},
+{"id":"lace","categories":["costumes","carpets_textiles"],"text":"dentelle|tulle|ajour","yes":"white lace or sheer fabric","no":"thick opaque fabric","en":"lace or sheer fabric","fr":"dentelle ou tissu ajouré","ar":"دانتيل أو قماش شفاف"},
+{"id":"velvet","categories":["costumes","carpets_textiles"],"text":"velours","yes":"velvet fabric","no":"flat cotton fabric","en":"velvet","fr":"velours","ar":"قطيفة"},
+{"id":"filigree","categories":["jewelry"],"text":"filigran","yes":"filigree jewelry","no":"smooth jewelry","en":"filigree","fr":"filigrane","ar":"تخريم"},
+{"id":"coral","categories":["jewelry"],"text":"corail|rouge","yes":"jewelry with red coral beads","no":"jewelry without red beads","en":"coral or red beads","fr":"corail ou perles rouges","ar":"مرجان أو خرز أحمر"},
+{"id":"enamel","categories":["jewelry"],"text":"émail|émaux","yes":"jewelry with coloured enamel","no":"plain silver jewelry","en":"coloured enamel","fr":"émail coloré","ar":"مينا ملونة"},
+{"id":"chains","categories":["jewelry"],"text":"chaîn","yes":"jewelry with hanging chains","no":"jewelry without chains","en":"chains","fr":"chaînes","ar":"سلاسل"},
+{"id":"hand","categories":["jewelry"],"text":"khamsa|khomsa|\\bmains?\\b","yes":"a hand of Fatima pendant","no":"jewelry without a hand shape","en":"hand motif (khomsa)","fr":"motif de main (khomsa)","ar":"شكل الخمسة"},
+{"id":"floral","categories":["pottery_ceramics"],"text":"flor|fleur|végét|feuill|rosace","yes":"ceramic with floral decoration","no":"ceramic without flowers","en":"floral decoration","fr":"décor floral","ar":"زخرفة نباتية"},
+{"id":"glazed","categories":["pottery_ceramics"],"text":"verniss|émail|émaux|glaç|faïence","yes":"shiny glazed ceramic","no":"matte unglazed pottery","en":"glazed surface","fr":"surface vernissée","ar":"سطح مزجج"},
+{"id":"handle","categories":["pottery_ceramics"],"text":"\\banses?\\b","yes":"a pot with handles","no":"a pot without handles","en":"handles","fr":"anses","ar":"مقابض"},
+{"id":"openwork","categories":["metalwork","woodwork"],"text":"ajour|perc|grill","yes":"openwork with pierced holes","no":"solid object","en":"openwork","fr":"décor ajouré","ar":"زخرفة مفرغة"}
+]
