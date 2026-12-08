@@ -1,0 +1,224 @@
+{
+  "task": "main_category_only",
+  "epochs": 8,
+  "best_val_accuracy": 0.65,
+  "test_accuracy": 0.7,
+  "test_macro_f1": 0.41776315789473684,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.0577,
+      "train_accuracy": 0.3333,
+      "val_loss": 1.4992,
+      "val_accuracy": 0.525
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8337,
+      "train_accuracy": 0.7353,
+      "val_loss": 1.3277,
+      "val_accuracy": 0.55
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5784,
+      "train_accuracy": 0.8725,
+      "val_loss": 1.2615,
+      "val_accuracy": 0.575
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2884,
+      "train_accuracy": 0.9118,
+      "val_loss": 1.2339,
+      "val_accuracy": 0.6
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2627,
+      "train_accuracy": 0.9363,
+      "val_loss": 1.2743,
+      "val_accuracy": 0.575
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1313,
+      "train_accuracy": 0.9657,
+      "val_loss": 1.2858,
+      "val_accuracy": 0.625
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.1409,
+      "train_accuracy": 0.9755,
+      "val_loss": 1.2856,
+      "val_accuracy": 0.65
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0818,
+      "train_accuracy": 0.9804,
+      "val_loss": 1.2626,
+      "val_accuracy": 0.625
+    }
+  ],
+  "classification_report": {
+    "basketry": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "carpets_textiles": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8,
+      "f1-score": 0.8421052631578947,
+      "support": 10.0
+    },
+    "costumes": {
+      "precision": 0.631578947368421,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.75,
+      "support": 13.0
+    },
+    "jewelry": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1-score": 0.75,
+      "support": 10.0
+    },
+    "leatherwork": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "metalwork": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "pottery_ceramics": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "woodwork": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "accuracy": 0.7,
+    "macro avg": {
+      "precision": 0.4400584795321637,
+      "recall": 0.41538461538461535,
+      "f1-score": 0.41776315789473684,
+      "support": 40.0
+    },
+    "weighted avg": {
+      "precision": 0.7274853801169591,
+      "recall": 0.7,
+      "f1-score": 0.6917763157894736,
+      "support": 40.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "basketry",
+    "carpets_textiles",
+    "costumes",
+    "jewelry",
+    "leatherwork",
+    "metalwork",
+    "pottery_ceramics",
+    "woodwork"
+  ],
+  "confusion_matrix": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      8,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      3,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "train_images": 204,
+  "val_images": 40,
+  "test_images": 40,
+  "note": "Local experiment. Inventory images are not cleared for redistribution. Subcategory was not trained."
+}

@@ -1,0 +1,2 @@
+﻿image_id,craft_id,image_path,category_id,category,subcategory_id,subcategory,object_type,annotation_status,image_quality_status,license_status,split,eval_eligible,record_origin
+IMG_EXT_0004,TC_EXT_0004,raw/downloaded_images/37f365089ba8b629.jpg,CAT02,costumes,SUB0203,headwear,"RMS portant la chéchia en Tunisie, Sousse 14 février 2015 (01)",visually_checked_provisional,valid,cc_by_sa,test,True,wikimedia_commons

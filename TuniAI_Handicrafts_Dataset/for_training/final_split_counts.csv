@@ -1,0 +1,4 @@
+﻿split,jewelry,costumes,carpets_textiles,pottery_ceramics,basketry,leatherwork,woodwork,metalwork
+train,254,417,103,472,28,17,46,51
+val,20,20,20,20,10,3,13,11
+test,20,20,21,20,10,3,12,11

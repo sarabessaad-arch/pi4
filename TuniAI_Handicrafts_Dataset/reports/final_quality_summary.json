@@ -1,0 +1,28 @@
+{
+  "candidate_images_reviewed": 100,
+  "review_actor": "model_visual_inspection",
+  "human_verified_count": 0,
+  "decisions": {
+    "accept_object": 41,
+    "needs_confirmation": 20,
+    "reject": 19,
+    "accept_real_world": 14,
+    "duplicate_hold": 6
+  },
+  "approved_object_photos": 46,
+  "real_world_images": 25,
+  "real_world_objects_by_category": {
+    "carpets_textiles": 9,
+    "costumes": 6,
+    "jewelry": 3,
+    "leatherwork": 1,
+    "pottery_ceramics": 4
+  },
+  "real_world_target_per_category": 20,
+  "inventory_rows_in_final_splits": 268,
+  "final_train": 240,
+  "final_val": 33,
+  "final_test": 41,
+  "leakage_pairs_train_vs_real_world": 0,
+  "needs_confirmation": 20
+}

@@ -1,0 +1,4 @@
+split,basketry,carpets_textiles,costumes,jewelry,leatherwork,metalwork,pottery_ceramics,woodwork
+test,0,10,12,10,0,0,0,0
+train,16,80,126,90,12,17,64,16
+val,0,10,12,10,0,0,0,0

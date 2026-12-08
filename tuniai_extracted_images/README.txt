@@ -1,0 +1,1 @@
+Images extracted from XLSX files; anchor rows are provisional and must be verified by visually inspecting each image and its source record. Images may have copyright restrictions. Do not redistribute without rights verification. The csv of inventory records is provided separately.

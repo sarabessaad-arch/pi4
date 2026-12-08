@@ -1,0 +1,10 @@
+{
+  "basketry": 0,
+  "carpets_textiles": 1,
+  "costumes": 2,
+  "jewelry": 3,
+  "leatherwork": 4,
+  "metalwork": 5,
+  "pottery_ceramics": 6,
+  "woodwork": 7
+}

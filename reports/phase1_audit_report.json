@@ -1,0 +1,4141 @@
+[
+  {
+    "filename": "Inventaire_bijoux_tunisiens_livre_Clémence Sugier, Bijoux tunisiens formes et symboles (1).xlsx",
+    "file_size_kb": 318.5,
+    "worksheets": [
+      {
+        "sheet_name": "Inventaire bijoux",
+        "max_row": 51,
+        "max_column": 6,
+        "columns": [
+          {
+            "name": "N°",
+            "non_null": 50,
+            "null": 0,
+            "unique_values": 50,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Photo intégrée",
+            "non_null": 0,
+            "null": 50,
+            "unique_values": 0,
+            "pct_missing": 100.0
+          },
+          {
+            "name": "Désignation",
+            "non_null": 50,
+            "null": 0,
+            "unique_values": 50,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Description (catégorie et résumé)",
+            "non_null": 50,
+            "null": 0,
+            "unique_values": 50,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Région",
+            "non_null": 50,
+            "null": 0,
+            "unique_values": 18,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Source",
+            "non_null": 50,
+            "null": 0,
+            "unique_values": 45,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "N°",
+          "Photo intégrée",
+          "Désignation",
+          "Description (catégorie et résumé)",
+          "Région",
+          "Source"
+        ],
+        "total_records": 50,
+        "empty_rows": 0,
+        "images_in_sheet": 50,
+        "hyperlinks": 0,
+        "data_quality_issues": [
+          "Column 'Photo intégrée': 100.0% missing"
+        ],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [
+          "Tunisie (non localisé)",
+          "Région non précisée",
+          "Tunisie rurale (non localisé)",
+          "Steppe centrale",
+          "Frontière tripolitaine",
+          "Moknine",
+          "Sousse",
+          "Tunis",
+          "Djerba",
+          "Sfax",
+          "Sud (type indiqué)",
+          "Steppe",
+          "Sud et Ouest (exemples du livre)",
+          "Tunisie (motif général)",
+          "Mahdia",
+          "Kerkennah",
+          "Plusieurs régions (non précisées)",
+          "Sahel ; Moknine (exemple du livre)"
+        ],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "N°": "1",
+            "Désignation": "Khomsa en pendentif",
+            "Description (catégorie et résumé)": "Pendentifs — Pendentif en forme de main suspendu à une chaîne, utilisé comme parure symbolique.",
+            "Région": "Tunisie (non localisé)",
+            "Source": "Clémence Sugier, Bijoux tunisiens : formes et symboles, p. 4 du PDF - BnT"
+          },
+          {
+            "N°": "2",
+            "Désignation": "Parure de tête à pendeloques",
+            "Description (catégorie et résumé)": "Parures de tête — Bijoux et perles fixés près de la coiffure, formant une parure tombante autour du visage.",
+            "Région": "Tunisie (non localisé)",
+            "Source": "Clémence Sugier, Bijoux tunisiens : formes et symboles, p. 7 du PDF - BnT"
+          },
+          {
+            "N°": "3",
+            "Désignation": "Boucle d’oreille à pendeloques",
+            "Description (catégorie et résumé)": "Boucles d’oreilles — Bijou suspendu composé de petits éléments métalliques articulés.",
+            "Région": "Région non précisée",
+            "Source": "Clémence Sugier, Bijoux tunisiens : formes et symboles, p. 11 du PDF - BnT"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Méthodologie",
+        "max_row": 8,
+        "max_column": 2,
+        "columns": [
+          {
+            "name": "À propos",
+            "non_null": 7,
+            "null": 0,
+            "unique_values": 7,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Inventaire extrait de l’ouvrage numérisé fourni par l’utilisateur",
+            "non_null": 7,
+            "null": 0,
+            "unique_values": 7,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "À propos",
+          "Inventaire extrait de l’ouvrage numérisé fourni par l’utilisateur"
+        ],
+        "total_records": 7,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "À propos": "Auteur",
+            "Inventaire extrait de l’ouvrage numérisé fourni par l’utilisateur": "Clémence Sugier"
+          },
+          {
+            "À propos": "Titre",
+            "Inventaire extrait de l’ouvrage numérisé fourni par l’utilisateur": "Bijoux tunisiens : formes et symboles"
+          },
+          {
+            "À propos": "Photographies",
+            "Inventaire extrait de l’ouvrage numérisé fourni par l’utilisateur": "Extraits fixes des pages du PDF original, intégrés directement dans le classeur"
+          }
+        ],
+        "duplicate_rows": 0
+      }
+    ],
+    "total_embedded_images": 50,
+    "embedded_image_details": [
+      {
+        "internal_path": "xl/media/image1.jpg",
+        "format": "JPEG",
+        "width": 105,
+        "height": 170,
+        "size_bytes": 4030,
+        "md5": "9fe38f1e787f1db0e3848a3fb41c51d6"
+      },
+      {
+        "internal_path": "xl/media/image2.jpg",
+        "format": "JPEG",
+        "width": 119,
+        "height": 170,
+        "size_bytes": 5062,
+        "md5": "b2450ec5c22e505215ed51dae1bba5d3"
+      },
+      {
+        "internal_path": "xl/media/image3.jpg",
+        "format": "JPEG",
+        "width": 96,
+        "height": 170,
+        "size_bytes": 4679,
+        "md5": "68ee52cd05616f2719b0507a4f1aa964"
+      },
+      {
+        "internal_path": "xl/media/image4.jpg",
+        "format": "JPEG",
+        "width": 110,
+        "height": 170,
+        "size_bytes": 3880,
+        "md5": "2269524c1afde0a60618a08482415412"
+      },
+      {
+        "internal_path": "xl/media/image5.jpg",
+        "format": "JPEG",
+        "width": 113,
+        "height": 170,
+        "size_bytes": 4617,
+        "md5": "df46bac0cb0b947bfd591b87ac19af1f"
+      },
+      {
+        "internal_path": "xl/media/image6.jpg",
+        "format": "JPEG",
+        "width": 163,
+        "height": 170,
+        "size_bytes": 9257,
+        "md5": "31b1a5c44f87286f3e38d8ee1cecfbff"
+      },
+      {
+        "internal_path": "xl/media/image7.jpg",
+        "format": "JPEG",
+        "width": 164,
+        "height": 170,
+        "size_bytes": 6102,
+        "md5": "b5f7649b2dd24ff30d445e6c07569877"
+      },
+      {
+        "internal_path": "xl/media/image8.jpg",
+        "format": "JPEG",
+        "width": 166,
+        "height": 170,
+        "size_bytes": 8147,
+        "md5": "02abcec71f0b35bf1be31cccddd1d101"
+      },
+      {
+        "internal_path": "xl/media/image9.jpg",
+        "format": "JPEG",
+        "width": 164,
+        "height": 170,
+        "size_bytes": 7602,
+        "md5": "f0d3e32c5a53eba8da6406107bde9d95"
+      },
+      {
+        "internal_path": "xl/media/image10.jpg",
+        "format": "JPEG",
+        "width": 232,
+        "height": 170,
+        "size_bytes": 10411,
+        "md5": "0e35b095b7e0e094ada942a0ec83df62"
+      },
+      {
+        "internal_path": "xl/media/image11.jpg",
+        "format": "JPEG",
+        "width": 159,
+        "height": 170,
+        "size_bytes": 7055,
+        "md5": "f432b56867fce52933ed4bfb9ce19c01"
+      },
+      {
+        "internal_path": "xl/media/image12.jpg",
+        "format": "JPEG",
+        "width": 166,
+        "height": 170,
+        "size_bytes": 4953,
+        "md5": "461ff60ce95a4786faf33e160de44b94"
+      },
+      {
+        "internal_path": "xl/media/image13.jpg",
+        "format": "JPEG",
+        "width": 165,
+        "height": 170,
+        "size_bytes": 5157,
+        "md5": "9990f45488106f0e3b5da65d38466105"
+      },
+      {
+        "internal_path": "xl/media/image14.jpg",
+        "format": "JPEG",
+        "width": 148,
+        "height": 170,
+        "size_bytes": 4089,
+        "md5": "912a4b5806b4e1b12d59d991b7b622da"
+      },
+      {
+        "internal_path": "xl/media/image15.jpg",
+        "format": "JPEG",
+        "width": 164,
+        "height": 170,
+        "size_bytes": 7455,
+        "md5": "4148f65e4cb6d66d62aeca2bea031a6e"
+      },
+      {
+        "internal_path": "xl/media/image16.jpg",
+        "format": "JPEG",
+        "width": 168,
+        "height": 170,
+        "size_bytes": 3951,
+        "md5": "30f5775c7e0bfd5e75ab48d8be7a7893"
+      },
+      {
+        "internal_path": "xl/media/image17.jpg",
+        "format": "JPEG",
+        "width": 157,
+        "height": 170,
+        "size_bytes": 5752,
+        "md5": "5c4a2a290e44ad9faaa76c50a990f8f8"
+      },
+      {
+        "internal_path": "xl/media/image18.jpg",
+        "format": "JPEG",
+        "width": 172,
+        "height": 170,
+        "size_bytes": 7243,
+        "md5": "bcc7d80e5a4b0c1a856a577074f6e958"
+      },
+      {
+        "internal_path": "xl/media/image19.jpg",
+        "format": "JPEG",
+        "width": 240,
+        "height": 109,
+        "size_bytes": 6099,
+        "md5": "ed58323821174847fbb84f20fb3350b0"
+      },
+      {
+        "internal_path": "xl/media/image20.jpg",
+        "format": "JPEG",
+        "width": 148,
+        "height": 170,
+        "size_bytes": 4146,
+        "md5": "425e729b36ae555a7a5939d3009569c3"
+      },
+      {
+        "internal_path": "xl/media/image21.jpg",
+        "format": "JPEG",
+        "width": 163,
+        "height": 170,
+        "size_bytes": 3985,
+        "md5": "f8c33852a8766e0d182e17d1b3a733a2"
+      },
+      {
+        "internal_path": "xl/media/image22.jpg",
+        "format": "JPEG",
+        "width": 161,
+        "height": 170,
+        "size_bytes": 4734,
+        "md5": "7af6086d2fe6b3a70a6285f78cd488b9"
+      },
+      {
+        "internal_path": "xl/media/image23.jpg",
+        "format": "JPEG",
+        "width": 163,
+        "height": 170,
+        "size_bytes": 4828,
+        "md5": "1b1b015048eeb43d4c79902a3d756c60"
+      },
+      {
+        "internal_path": "xl/media/image24.jpg",
+        "format": "JPEG",
+        "width": 164,
+        "height": 170,
+        "size_bytes": 7620,
+        "md5": "6c7b0dfac852006b243a940bc26e4a7d"
+      },
+      {
+        "internal_path": "xl/media/image25.jpg",
+        "format": "JPEG",
+        "width": 164,
+        "height": 170,
+        "size_bytes": 5310,
+        "md5": "5a5cc1b8892b18ce62772fd51cfde193"
+      },
+      {
+        "internal_path": "xl/media/image26.jpg",
+        "format": "JPEG",
+        "width": 170,
+        "height": 170,
+        "size_bytes": 6485,
+        "md5": "372abe46ec79c3c1529474cc639ba610"
+      },
+      {
+        "internal_path": "xl/media/image27.jpg",
+        "format": "JPEG",
+        "width": 165,
+        "height": 170,
+        "size_bytes": 4618,
+        "md5": "fdbcc610d5f187176b914c92423edefe"
+      },
+      {
+        "internal_path": "xl/media/image28.jpg",
+        "format": "JPEG",
+        "width": 133,
+        "height": 170,
+        "size_bytes": 4965,
+        "md5": "7103cbac9c83daa7754709b1987728ba"
+      },
+      {
+        "internal_path": "xl/media/image29.jpg",
+        "format": "JPEG",
+        "width": 127,
+        "height": 170,
+        "size_bytes": 3814,
+        "md5": "2978765540a9d1bed561a256c1d1a7bf"
+      },
+      {
+        "internal_path": "xl/media/image30.jpg",
+        "format": "JPEG",
+        "width": 163,
+        "height": 170,
+        "size_bytes": 7074,
+        "md5": "95447c005f46e871f1f15b7dafbbad25"
+      },
+      {
+        "internal_path": "xl/media/image31.jpg",
+        "format": "JPEG",
+        "width": 240,
+        "height": 80,
+        "size_bytes": 4456,
+        "md5": "44e71527c59a1321cfd24479c9d261f4"
+      },
+      {
+        "internal_path": "xl/media/image32.jpg",
+        "format": "JPEG",
+        "width": 163,
+        "height": 170,
+        "size_bytes": 7462,
+        "md5": "9dbebf1f092ffcf2500e3a4c9de37c48"
+      },
+      {
+        "internal_path": "xl/media/image33.jpg",
+        "format": "JPEG",
+        "width": 163,
+        "height": 170,
+        "size_bytes": 8656,
+        "md5": "8873ec5a706dfac39ef89ee0cc34d044"
+      },
+      {
+        "internal_path": "xl/media/image34.jpg",
+        "format": "JPEG",
+        "width": 165,
+        "height": 170,
+        "size_bytes": 5399,
+        "md5": "686f35584752f29c645212016827cb9c"
+      },
+      {
+        "internal_path": "xl/media/image35.jpg",
+        "format": "JPEG",
+        "width": 139,
+        "height": 170,
+        "size_bytes": 4561,
+        "md5": "8e861a0fb33c4d0da4cd9250ce96dac5"
+      },
+      {
+        "internal_path": "xl/media/image36.jpg",
+        "format": "JPEG",
+        "width": 240,
+        "height": 124,
+        "size_bytes": 4528,
+        "md5": "bbc9a7a1daabee5f32ff67f398b81546"
+      },
+      {
+        "internal_path": "xl/media/image37.jpg",
+        "format": "JPEG",
+        "width": 240,
+        "height": 165,
+        "size_bytes": 8958,
+        "md5": "12c395e3eabe02117ff805fff61b0b67"
+      },
+      {
+        "internal_path": "xl/media/image38.jpg",
+        "format": "JPEG",
+        "width": 168,
+        "height": 170,
+        "size_bytes": 3254,
+        "md5": "a354502af12eaa63772c3b93aaace566"
+      },
+      {
+        "internal_path": "xl/media/image39.jpg",
+        "format": "JPEG",
+        "width": 240,
+        "height": 125,
+        "size_bytes": 6155,
+        "md5": "cfde19dc585e19a51bb45a798ce724a4"
+      },
+      {
+        "internal_path": "xl/media/image40.jpg",
+        "format": "JPEG",
+        "width": 170,
+        "height": 170,
+        "size_bytes": 7373,
+        "md5": "91a973a5dfa0a3c9f8ab0be8e4cbc75b"
+      },
+      {
+        "internal_path": "xl/media/image42.jpg",
+        "format": "JPEG",
+        "width": 207,
+        "height": 170,
+        "size_bytes": 7766,
+        "md5": "407c6c606e084bb81aed959746a00a4d"
+      },
+      {
+        "internal_path": "xl/media/image43.jpg",
+        "format": "JPEG",
+        "width": 231,
+        "height": 170,
+        "size_bytes": 5637,
+        "md5": "0bcd81b878afa2020f8290c282818ad4"
+      },
+      {
+        "internal_path": "xl/media/image44.jpg",
+        "format": "JPEG",
+        "width": 170,
+        "height": 170,
+        "size_bytes": 3944,
+        "md5": "041e81e0595a5e8d54a3934c7d9e684a"
+      },
+      {
+        "internal_path": "xl/media/image45.jpg",
+        "format": "JPEG",
+        "width": 240,
+        "height": 123,
+        "size_bytes": 8651,
+        "md5": "8e3e8067ee382a27cef9c532ce3f915c"
+      },
+      {
+        "internal_path": "xl/media/image46.jpg",
+        "format": "JPEG",
+        "width": 163,
+        "height": 170,
+        "size_bytes": 7915,
+        "md5": "6d1595fa65b68000eb0fa2fd56028552"
+      },
+      {
+        "internal_path": "xl/media/image47.jpg",
+        "format": "JPEG",
+        "width": 159,
+        "height": 170,
+        "size_bytes": 7245,
+        "md5": "e3d6fdf99c3c250882aad02cc9dfec16"
+      },
+      {
+        "internal_path": "xl/media/image48.jpg",
+        "format": "JPEG",
+        "width": 166,
+        "height": 170,
+        "size_bytes": 8371,
+        "md5": "b50bcb582a930afdc3dfb5d2ad7ce090"
+      },
+      {
+        "internal_path": "xl/media/image41.jpg",
+        "format": "JPEG",
+        "width": 170,
+        "height": 170,
+        "size_bytes": 8094,
+        "md5": "e24ad942be1fa63bf9b4671014332963"
+      },
+      {
+        "internal_path": "xl/media/image50.jpg",
+        "format": "JPEG",
+        "width": 163,
+        "height": 170,
+        "size_bytes": 4351,
+        "md5": "31a4b0b5c5061cbf8dde4d056e4f9aa1"
+      },
+      {
+        "internal_path": "xl/media/image49.jpg",
+        "format": "JPEG",
+        "width": 240,
+        "height": 166,
+        "size_bytes": 8301,
+        "md5": "74b32775c3568ab3cce2edfe3d44eff2"
+      }
+    ]
+  },
+  {
+    "filename": "Inventaire_costumes_tunisiens_livre1 (1).xlsx",
+    "file_size_kb": 296.6,
+    "worksheets": [
+      {
+        "sheet_name": "Costumes du livre",
+        "max_row": 69,
+        "max_column": 6,
+        "columns": [
+          {
+            "name": "Planche",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 68,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Illustration originale",
+            "non_null": 0,
+            "null": 68,
+            "unique_values": 0,
+            "pct_missing": 100.0
+          },
+          {
+            "name": "Désignation (livre)",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 68,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Description",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 68,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Région",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 30,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Source",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 68,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "Planche",
+          "Illustration originale",
+          "Désignation (livre)",
+          "Description",
+          "Région",
+          "Source"
+        ],
+        "total_records": 68,
+        "empty_rows": 0,
+        "images_in_sheet": 68,
+        "hyperlinks": 0,
+        "data_quality_issues": [
+          "Column 'Illustration originale': 100.0% missing",
+          "Column 'Désignation (livre)': whitespace inconsistencies"
+        ],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [
+          "Tunis",
+          "Rafraf / Bizerte",
+          "Nabeul",
+          "Hammamet",
+          "Menzel Témime",
+          "Menzel Hor",
+          "Sousse",
+          "Monastir",
+          "Mahdia",
+          "Moknine",
+          "Ksar Hellal",
+          "Ouardanine",
+          "El Jem",
+          "Sfax",
+          "Kerkennah",
+          "Midoun / Mahboubine (Djerba)",
+          "Guellala (Djerba)",
+          "Ajim (Djerba)",
+          "Houmt Souk (Djerba)",
+          "Hara Kbira (Djerba)",
+          "Gabès",
+          "Médenine",
+          "Hadège (Matmata)",
+          "Tamezret (Matmata)",
+          "Chénini (Tataouine)",
+          "Sud-Est tunisien",
+          "Saket / Gafsa",
+          "Tozeur",
+          "Kébili",
+          "Le Kef"
+        ],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "Planche": "1",
+            "Désignation (livre)": "TUNIS - Caftan du XVIIIe S.",
+            "Description": "Caftan de mariage en velours violet, orné de galons précieux et de broderies d’or et d’argent, emblématique du luxe tunisois au XVIIIe siècle.",
+            "Région": "Tunis",
+            "Source": "Les costumes traditionnels féminins de Tunisie, BNT, 2021 — planche 1, page PDF 15"
+          },
+          {
+            "Planche": "2",
+            "Désignation (livre)": "TUNIS - Costume de la mariée sous Sadok Bey (1854-1882) : qmejja",
+            "Description": "Ensemble nuptial dominé par la qmejja dorée, avec des accessoires assortis et une riche broderie, en usage à la cour beylicale.",
+            "Région": "Tunis",
+            "Source": "Les costumes traditionnels féminins de Tunisie, BNT, 2021 — planche 2, page PDF 16"
+          },
+          {
+            "Planche": "3",
+            "Désignation (livre)": "TUNIS – Costume quotidien d’une femme de la bourgeoisie dans la 1ère moitié du XIXe S.",
+            "Description": "Tenue bourgeoise du quotidien associant une jebba à une coiffe taq‘īda relativement basse et à des ornements discrets.",
+            "Région": "Tunis",
+            "Source": "Les costumes traditionnels féminins de Tunisie, BNT, 2021 — planche 3, page PDF 17"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Méthode et source",
+        "max_row": 11,
+        "max_column": 2,
+        "columns": [
+          {
+            "name": "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 10,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 10,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE",
+          ""
+        ],
+        "total_records": 10,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE": "Source",
+            "unnamed": "Les costumes traditionnels féminins de Tunisie — Bibliothèque nationale de Tunisie, 2e édition (2021), ouvrage fondé sur les enquêtes ethnologiques 1966–1970."
+          },
+          {
+            "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE": "Fichier analysé",
+            "unnamed": "a999986.pdf — 145 pages PDF."
+          },
+          {
+            "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE": "Couverture",
+            "unnamed": "Une entrée par planche illustrée (planches 1 à 68)."
+          }
+        ],
+        "duplicate_rows": 0
+      }
+    ],
+    "total_embedded_images": 68,
+    "embedded_image_details": [
+      {
+        "internal_path": "xl/media/image1.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3809,
+        "md5": "3f2bbaf176096aeeef58af159e0ea714"
+      },
+      {
+        "internal_path": "xl/media/image2.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3805,
+        "md5": "13b8b1c94dceed9a6f1e19be9ce53f68"
+      },
+      {
+        "internal_path": "xl/media/image3.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3683,
+        "md5": "03a3bd675ba300885c61b0a275c33187"
+      },
+      {
+        "internal_path": "xl/media/image4.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3208,
+        "md5": "69a36dc9a5954c3a0efbbf817ad9fd65"
+      },
+      {
+        "internal_path": "xl/media/image5.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3369,
+        "md5": "7aeb08a231d5c04f1c7e5c5a033e14a6"
+      },
+      {
+        "internal_path": "xl/media/image6.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4563,
+        "md5": "55a2024d552f6e919b954e8faf740e05"
+      },
+      {
+        "internal_path": "xl/media/image7.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3631,
+        "md5": "ab8ec97785eaee54d5b966ba1d2cb5ff"
+      },
+      {
+        "internal_path": "xl/media/image8.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5139,
+        "md5": "ebbe73177b21ae721f299be303e9755a"
+      },
+      {
+        "internal_path": "xl/media/image9.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3746,
+        "md5": "4b86a96dc156d753fd1adb109fac0570"
+      },
+      {
+        "internal_path": "xl/media/image10.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3275,
+        "md5": "c4c6584611590dedc3ec3eb40ee628fc"
+      },
+      {
+        "internal_path": "xl/media/image11.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4170,
+        "md5": "fc2c3c462e33f47469dcbaf7f0fb2420"
+      },
+      {
+        "internal_path": "xl/media/image12.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5579,
+        "md5": "4f4b8eccc2ae726160061d0767e61594"
+      },
+      {
+        "internal_path": "xl/media/image13.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3960,
+        "md5": "ad0dddb20bf907e59066962d08a13c56"
+      },
+      {
+        "internal_path": "xl/media/image14.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4284,
+        "md5": "e585aa22b1735eb08b4905222e468873"
+      },
+      {
+        "internal_path": "xl/media/image15.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5163,
+        "md5": "5e919e9ea3900fca0ee9a1db28a0b240"
+      },
+      {
+        "internal_path": "xl/media/image16.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4215,
+        "md5": "501a2083161eba2977f8cbe1b7d85530"
+      },
+      {
+        "internal_path": "xl/media/image17.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 7581,
+        "md5": "2fc0581f73007964bb2e1f1b49bb554e"
+      },
+      {
+        "internal_path": "xl/media/image18.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3333,
+        "md5": "4e19c4e4344f710287294e542241a172"
+      },
+      {
+        "internal_path": "xl/media/image19.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5388,
+        "md5": "8fee7871b046c29e6ae50cfbef45b5c3"
+      },
+      {
+        "internal_path": "xl/media/image20.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4008,
+        "md5": "a80c940a09cc0decbf4ca075a8a9f69f"
+      },
+      {
+        "internal_path": "xl/media/image21.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3538,
+        "md5": "ef1dd3cb81d759a7c3f7a96df7e68ecc"
+      },
+      {
+        "internal_path": "xl/media/image22.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3812,
+        "md5": "dcaf10613ae6e3360732c0f9aaf4a218"
+      },
+      {
+        "internal_path": "xl/media/image23.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3513,
+        "md5": "6696afe47348b14de822f42a2e6d1c62"
+      },
+      {
+        "internal_path": "xl/media/image24.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3238,
+        "md5": "a4ab5e0b3e54c05d4bfe949660644423"
+      },
+      {
+        "internal_path": "xl/media/image25.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5131,
+        "md5": "896526cddb0bfa349a29f56b4a68c41e"
+      },
+      {
+        "internal_path": "xl/media/image26.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4252,
+        "md5": "8ea32f981372d37dc311af40fd9b5fb7"
+      },
+      {
+        "internal_path": "xl/media/image27.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3812,
+        "md5": "4feb098c7717b2aa502343c04562894b"
+      },
+      {
+        "internal_path": "xl/media/image28.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3363,
+        "md5": "d9c003f07a73bdd867205b89783f5b07"
+      },
+      {
+        "internal_path": "xl/media/image29.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4277,
+        "md5": "b378f911532df039b255e1de16ac4398"
+      },
+      {
+        "internal_path": "xl/media/image30.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4781,
+        "md5": "a67bea273b923573a303773896d014ef"
+      },
+      {
+        "internal_path": "xl/media/image31.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3372,
+        "md5": "b09fbe473927d965d897502ee7ab741b"
+      },
+      {
+        "internal_path": "xl/media/image32.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4227,
+        "md5": "83eaa86560c519e51e2e7dd34cbef036"
+      },
+      {
+        "internal_path": "xl/media/image33.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3696,
+        "md5": "cd8aa3dfe8d1e8438f63f59b1b7ca445"
+      },
+      {
+        "internal_path": "xl/media/image34.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4504,
+        "md5": "342541ae32295424ee5e6a754ce5aeca"
+      },
+      {
+        "internal_path": "xl/media/image35.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4286,
+        "md5": "29867b9b39e421cd0dbb2e1d2bff22f9"
+      },
+      {
+        "internal_path": "xl/media/image36.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4184,
+        "md5": "e8916296bf9fa57fea2d357710264e7f"
+      },
+      {
+        "internal_path": "xl/media/image37.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3877,
+        "md5": "175e6ec7a858915bea9bc5d3e54d0d28"
+      },
+      {
+        "internal_path": "xl/media/image38.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3257,
+        "md5": "e5a7ca047ee60cac57df62f7a6b2286d"
+      },
+      {
+        "internal_path": "xl/media/image39.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3780,
+        "md5": "942427574b437443eabf5efbcb091401"
+      },
+      {
+        "internal_path": "xl/media/image40.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3725,
+        "md5": "75613c9b4b036cd2064a698ff38c4f14"
+      },
+      {
+        "internal_path": "xl/media/image41.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4462,
+        "md5": "2283e4943f057155c81a539edff0b8a0"
+      },
+      {
+        "internal_path": "xl/media/image42.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4221,
+        "md5": "71f18f8dc8b8dc1f631abea62546ca2c"
+      },
+      {
+        "internal_path": "xl/media/image43.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4082,
+        "md5": "6f30ae4cde637b7f70f626263c187e70"
+      },
+      {
+        "internal_path": "xl/media/image44.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4253,
+        "md5": "bc9ef05d7e7f00c7b382a0dbb82f3698"
+      },
+      {
+        "internal_path": "xl/media/image45.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3736,
+        "md5": "a154ff9780ca182287dc0e13732e15ed"
+      },
+      {
+        "internal_path": "xl/media/image46.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3696,
+        "md5": "47561759ae9e52997ba47ba92271a31d"
+      },
+      {
+        "internal_path": "xl/media/image47.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3790,
+        "md5": "830b6d51e258c9448cef6893c05f1960"
+      },
+      {
+        "internal_path": "xl/media/image48.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3623,
+        "md5": "a8a1795efd7b3158ec8b77036475079c"
+      },
+      {
+        "internal_path": "xl/media/image49.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3001,
+        "md5": "244e48748792cd2620e1f8b9ce6a5a3d"
+      },
+      {
+        "internal_path": "xl/media/image50.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3735,
+        "md5": "7a0fbe956a26e9524547c6c95949683a"
+      },
+      {
+        "internal_path": "xl/media/image51.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3326,
+        "md5": "d9281ff2b505a6f0c7bb7f1d15c5ba8e"
+      },
+      {
+        "internal_path": "xl/media/image52.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4288,
+        "md5": "051ccb4a792eaaf7dd6cea627a583cfd"
+      },
+      {
+        "internal_path": "xl/media/image53.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3619,
+        "md5": "eb545a2153613b1b9513e35636bb617e"
+      },
+      {
+        "internal_path": "xl/media/image54.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4711,
+        "md5": "9fa0491ff0c760ba91e1a7ef6ca77de6"
+      },
+      {
+        "internal_path": "xl/media/image56.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4562,
+        "md5": "738b7d7776e04832837cf0ea1d610ffc"
+      },
+      {
+        "internal_path": "xl/media/image57.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4804,
+        "md5": "254c3872887b7a9c01c9684119216ae2"
+      },
+      {
+        "internal_path": "xl/media/image58.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4161,
+        "md5": "a027198183ed784683196eec195310fc"
+      },
+      {
+        "internal_path": "xl/media/image59.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3669,
+        "md5": "057e39c5d4e166c80b4c044eaf1c8393"
+      },
+      {
+        "internal_path": "xl/media/image60.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3642,
+        "md5": "973080b73d4e35ea551cb74ac97684f1"
+      },
+      {
+        "internal_path": "xl/media/image61.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3466,
+        "md5": "f0bf47118c35b8b6f17498410cd15f70"
+      },
+      {
+        "internal_path": "xl/media/image62.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3701,
+        "md5": "00502d67883e91e674bb356dc7393a88"
+      },
+      {
+        "internal_path": "xl/media/image63.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4882,
+        "md5": "10791ed170f71d497e83bc41b2247c61"
+      },
+      {
+        "internal_path": "xl/media/image64.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3284,
+        "md5": "5658d5eef77619e075527623aa6e6b9a"
+      },
+      {
+        "internal_path": "xl/media/image55.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4458,
+        "md5": "3ac1dcf994d987c446c25386d16af813"
+      },
+      {
+        "internal_path": "xl/media/image66.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 2828,
+        "md5": "e970bcaa3320d5cd54593af11c0e5f0b"
+      },
+      {
+        "internal_path": "xl/media/image67.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3758,
+        "md5": "f691a54156509691b44f206a71c36d85"
+      },
+      {
+        "internal_path": "xl/media/image68.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3495,
+        "md5": "bdafc53ccbc2a6f13c46ac4de4cbd02c"
+      },
+      {
+        "internal_path": "xl/media/image65.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3373,
+        "md5": "150967eeac8c7c88716856807fe4fa67"
+      }
+    ]
+  },
+  {
+    "filename": "Inventaire_costumes_tunisiens_livre1.xlsx",
+    "file_size_kb": 296.5,
+    "worksheets": [
+      {
+        "sheet_name": "Costumes du livre",
+        "max_row": 69,
+        "max_column": 6,
+        "columns": [
+          {
+            "name": "Planche",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 68,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Illustration originale",
+            "non_null": 0,
+            "null": 68,
+            "unique_values": 0,
+            "pct_missing": 100.0
+          },
+          {
+            "name": "Désignation (livre)",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 68,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Description",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 68,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Région",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 30,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Source",
+            "non_null": 68,
+            "null": 0,
+            "unique_values": 68,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "Planche",
+          "Illustration originale",
+          "Désignation (livre)",
+          "Description",
+          "Région",
+          "Source"
+        ],
+        "total_records": 68,
+        "empty_rows": 0,
+        "images_in_sheet": 68,
+        "hyperlinks": 0,
+        "data_quality_issues": [
+          "Column 'Illustration originale': 100.0% missing",
+          "Column 'Désignation (livre)': whitespace inconsistencies"
+        ],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [
+          "Tunis",
+          "Rafraf / Bizerte",
+          "Nabeul",
+          "Hammamet",
+          "Menzel Témime",
+          "Menzel Hor",
+          "Sousse",
+          "Monastir",
+          "Mahdia",
+          "Moknine",
+          "Ksar Hellal",
+          "Ouardanine",
+          "El Jem",
+          "Sfax",
+          "Kerkennah",
+          "Midoun / Mahboubine (Djerba)",
+          "Guellala (Djerba)",
+          "Ajim (Djerba)",
+          "Houmt Souk (Djerba)",
+          "Hara Kbira (Djerba)",
+          "Gabès",
+          "Médenine",
+          "Hadège (Matmata)",
+          "Tamezret (Matmata)",
+          "Chénini (Tataouine)",
+          "Sud-Est tunisien",
+          "Saket / Gafsa",
+          "Tozeur",
+          "Kébili",
+          "Le Kef"
+        ],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "Planche": "1",
+            "Désignation (livre)": "TUNIS - Caftan du XVIIIe S.",
+            "Description": "Caftan de mariage en velours violet, orné de galons précieux et de broderies d’or et d’argent, emblématique du luxe tunisois au XVIIIe siècle.",
+            "Région": "Tunis",
+            "Source": "Les costumes traditionnels féminins de Tunisie, BNT, 2021 — planche 1, page PDF 15"
+          },
+          {
+            "Planche": "2",
+            "Désignation (livre)": "TUNIS - Costume de la mariée sous Sadok Bey (1854-1882) : qmejja",
+            "Description": "Ensemble nuptial dominé par la qmejja dorée, avec des accessoires assortis et une riche broderie, en usage à la cour beylicale.",
+            "Région": "Tunis",
+            "Source": "Les costumes traditionnels féminins de Tunisie, BNT, 2021 — planche 2, page PDF 16"
+          },
+          {
+            "Planche": "3",
+            "Désignation (livre)": "TUNIS – Costume quotidien d’une femme de la bourgeoisie dans la 1ère moitié du XIXe S.",
+            "Description": "Tenue bourgeoise du quotidien associant une jebba à une coiffe taq‘īda relativement basse et à des ornements discrets.",
+            "Région": "Tunis",
+            "Source": "Les costumes traditionnels féminins de Tunisie, BNT, 2021 — planche 3, page PDF 17"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Méthode et source",
+        "max_row": 11,
+        "max_column": 2,
+        "columns": [
+          {
+            "name": "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 10,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 10,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE",
+          ""
+        ],
+        "total_records": 10,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE": "Source",
+            "unnamed": "Les costumes traditionnels féminins de Tunisie — Bibliothèque nationale de Tunisie, 2e édition (2021), ouvrage fondé sur les enquêtes ethnologiques 1966–1970."
+          },
+          {
+            "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE": "Fichier analysé",
+            "unnamed": "a999986.pdf — 145 pages PDF."
+          },
+          {
+            "INVENTAIRE DES COSTUMES FÉMININS TRADITIONNELS DE TUNISIE": "Couverture",
+            "unnamed": "Une entrée par planche illustrée (planches 1 à 68)."
+          }
+        ],
+        "duplicate_rows": 0
+      }
+    ],
+    "total_embedded_images": 68,
+    "embedded_image_details": [
+      {
+        "internal_path": "xl/media/image1.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3809,
+        "md5": "3f2bbaf176096aeeef58af159e0ea714"
+      },
+      {
+        "internal_path": "xl/media/image2.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3805,
+        "md5": "13b8b1c94dceed9a6f1e19be9ce53f68"
+      },
+      {
+        "internal_path": "xl/media/image3.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3683,
+        "md5": "03a3bd675ba300885c61b0a275c33187"
+      },
+      {
+        "internal_path": "xl/media/image4.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3208,
+        "md5": "69a36dc9a5954c3a0efbbf817ad9fd65"
+      },
+      {
+        "internal_path": "xl/media/image5.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3369,
+        "md5": "7aeb08a231d5c04f1c7e5c5a033e14a6"
+      },
+      {
+        "internal_path": "xl/media/image6.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4563,
+        "md5": "55a2024d552f6e919b954e8faf740e05"
+      },
+      {
+        "internal_path": "xl/media/image7.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3631,
+        "md5": "ab8ec97785eaee54d5b966ba1d2cb5ff"
+      },
+      {
+        "internal_path": "xl/media/image8.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5139,
+        "md5": "ebbe73177b21ae721f299be303e9755a"
+      },
+      {
+        "internal_path": "xl/media/image9.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3746,
+        "md5": "4b86a96dc156d753fd1adb109fac0570"
+      },
+      {
+        "internal_path": "xl/media/image10.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3275,
+        "md5": "c4c6584611590dedc3ec3eb40ee628fc"
+      },
+      {
+        "internal_path": "xl/media/image11.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4170,
+        "md5": "fc2c3c462e33f47469dcbaf7f0fb2420"
+      },
+      {
+        "internal_path": "xl/media/image12.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5579,
+        "md5": "4f4b8eccc2ae726160061d0767e61594"
+      },
+      {
+        "internal_path": "xl/media/image13.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3960,
+        "md5": "ad0dddb20bf907e59066962d08a13c56"
+      },
+      {
+        "internal_path": "xl/media/image14.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4284,
+        "md5": "e585aa22b1735eb08b4905222e468873"
+      },
+      {
+        "internal_path": "xl/media/image15.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5163,
+        "md5": "5e919e9ea3900fca0ee9a1db28a0b240"
+      },
+      {
+        "internal_path": "xl/media/image16.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4215,
+        "md5": "501a2083161eba2977f8cbe1b7d85530"
+      },
+      {
+        "internal_path": "xl/media/image17.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 7581,
+        "md5": "2fc0581f73007964bb2e1f1b49bb554e"
+      },
+      {
+        "internal_path": "xl/media/image18.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3333,
+        "md5": "4e19c4e4344f710287294e542241a172"
+      },
+      {
+        "internal_path": "xl/media/image19.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5388,
+        "md5": "8fee7871b046c29e6ae50cfbef45b5c3"
+      },
+      {
+        "internal_path": "xl/media/image20.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4008,
+        "md5": "a80c940a09cc0decbf4ca075a8a9f69f"
+      },
+      {
+        "internal_path": "xl/media/image21.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3538,
+        "md5": "ef1dd3cb81d759a7c3f7a96df7e68ecc"
+      },
+      {
+        "internal_path": "xl/media/image22.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3812,
+        "md5": "dcaf10613ae6e3360732c0f9aaf4a218"
+      },
+      {
+        "internal_path": "xl/media/image23.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3513,
+        "md5": "6696afe47348b14de822f42a2e6d1c62"
+      },
+      {
+        "internal_path": "xl/media/image24.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3238,
+        "md5": "a4ab5e0b3e54c05d4bfe949660644423"
+      },
+      {
+        "internal_path": "xl/media/image25.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 5131,
+        "md5": "896526cddb0bfa349a29f56b4a68c41e"
+      },
+      {
+        "internal_path": "xl/media/image26.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4252,
+        "md5": "8ea32f981372d37dc311af40fd9b5fb7"
+      },
+      {
+        "internal_path": "xl/media/image27.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3812,
+        "md5": "4feb098c7717b2aa502343c04562894b"
+      },
+      {
+        "internal_path": "xl/media/image28.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3363,
+        "md5": "d9c003f07a73bdd867205b89783f5b07"
+      },
+      {
+        "internal_path": "xl/media/image29.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4277,
+        "md5": "b378f911532df039b255e1de16ac4398"
+      },
+      {
+        "internal_path": "xl/media/image30.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4781,
+        "md5": "a67bea273b923573a303773896d014ef"
+      },
+      {
+        "internal_path": "xl/media/image31.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3372,
+        "md5": "b09fbe473927d965d897502ee7ab741b"
+      },
+      {
+        "internal_path": "xl/media/image32.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4227,
+        "md5": "83eaa86560c519e51e2e7dd34cbef036"
+      },
+      {
+        "internal_path": "xl/media/image33.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3696,
+        "md5": "cd8aa3dfe8d1e8438f63f59b1b7ca445"
+      },
+      {
+        "internal_path": "xl/media/image34.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4504,
+        "md5": "342541ae32295424ee5e6a754ce5aeca"
+      },
+      {
+        "internal_path": "xl/media/image35.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4286,
+        "md5": "29867b9b39e421cd0dbb2e1d2bff22f9"
+      },
+      {
+        "internal_path": "xl/media/image36.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4184,
+        "md5": "e8916296bf9fa57fea2d357710264e7f"
+      },
+      {
+        "internal_path": "xl/media/image37.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3877,
+        "md5": "175e6ec7a858915bea9bc5d3e54d0d28"
+      },
+      {
+        "internal_path": "xl/media/image38.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3257,
+        "md5": "e5a7ca047ee60cac57df62f7a6b2286d"
+      },
+      {
+        "internal_path": "xl/media/image39.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3780,
+        "md5": "942427574b437443eabf5efbcb091401"
+      },
+      {
+        "internal_path": "xl/media/image40.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3725,
+        "md5": "75613c9b4b036cd2064a698ff38c4f14"
+      },
+      {
+        "internal_path": "xl/media/image41.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4462,
+        "md5": "2283e4943f057155c81a539edff0b8a0"
+      },
+      {
+        "internal_path": "xl/media/image42.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4221,
+        "md5": "71f18f8dc8b8dc1f631abea62546ca2c"
+      },
+      {
+        "internal_path": "xl/media/image43.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4082,
+        "md5": "6f30ae4cde637b7f70f626263c187e70"
+      },
+      {
+        "internal_path": "xl/media/image44.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4253,
+        "md5": "bc9ef05d7e7f00c7b382a0dbb82f3698"
+      },
+      {
+        "internal_path": "xl/media/image45.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3736,
+        "md5": "a154ff9780ca182287dc0e13732e15ed"
+      },
+      {
+        "internal_path": "xl/media/image46.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3696,
+        "md5": "47561759ae9e52997ba47ba92271a31d"
+      },
+      {
+        "internal_path": "xl/media/image47.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3790,
+        "md5": "830b6d51e258c9448cef6893c05f1960"
+      },
+      {
+        "internal_path": "xl/media/image48.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3623,
+        "md5": "a8a1795efd7b3158ec8b77036475079c"
+      },
+      {
+        "internal_path": "xl/media/image49.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3001,
+        "md5": "244e48748792cd2620e1f8b9ce6a5a3d"
+      },
+      {
+        "internal_path": "xl/media/image50.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3735,
+        "md5": "7a0fbe956a26e9524547c6c95949683a"
+      },
+      {
+        "internal_path": "xl/media/image51.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3326,
+        "md5": "d9281ff2b505a6f0c7bb7f1d15c5ba8e"
+      },
+      {
+        "internal_path": "xl/media/image52.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4288,
+        "md5": "051ccb4a792eaaf7dd6cea627a583cfd"
+      },
+      {
+        "internal_path": "xl/media/image53.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3619,
+        "md5": "eb545a2153613b1b9513e35636bb617e"
+      },
+      {
+        "internal_path": "xl/media/image54.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4711,
+        "md5": "9fa0491ff0c760ba91e1a7ef6ca77de6"
+      },
+      {
+        "internal_path": "xl/media/image56.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4562,
+        "md5": "738b7d7776e04832837cf0ea1d610ffc"
+      },
+      {
+        "internal_path": "xl/media/image57.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4804,
+        "md5": "254c3872887b7a9c01c9684119216ae2"
+      },
+      {
+        "internal_path": "xl/media/image58.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4161,
+        "md5": "a027198183ed784683196eec195310fc"
+      },
+      {
+        "internal_path": "xl/media/image59.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3669,
+        "md5": "057e39c5d4e166c80b4c044eaf1c8393"
+      },
+      {
+        "internal_path": "xl/media/image60.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3642,
+        "md5": "973080b73d4e35ea551cb74ac97684f1"
+      },
+      {
+        "internal_path": "xl/media/image61.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3466,
+        "md5": "f0bf47118c35b8b6f17498410cd15f70"
+      },
+      {
+        "internal_path": "xl/media/image62.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3701,
+        "md5": "00502d67883e91e674bb356dc7393a88"
+      },
+      {
+        "internal_path": "xl/media/image63.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4882,
+        "md5": "10791ed170f71d497e83bc41b2247c61"
+      },
+      {
+        "internal_path": "xl/media/image64.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3284,
+        "md5": "5658d5eef77619e075527623aa6e6b9a"
+      },
+      {
+        "internal_path": "xl/media/image55.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 4458,
+        "md5": "3ac1dcf994d987c446c25386d16af813"
+      },
+      {
+        "internal_path": "xl/media/image66.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 2828,
+        "md5": "e970bcaa3320d5cd54593af11c0e5f0b"
+      },
+      {
+        "internal_path": "xl/media/image67.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3758,
+        "md5": "f691a54156509691b44f206a71c36d85"
+      },
+      {
+        "internal_path": "xl/media/image68.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3495,
+        "md5": "bdafc53ccbc2a6f13c46ac4de4cbd02c"
+      },
+      {
+        "internal_path": "xl/media/image65.jpg",
+        "format": "JPEG",
+        "width": 124,
+        "height": 180,
+        "size_bytes": 3373,
+        "md5": "150967eeac8c7c88716856807fe4fa67"
+      }
+    ]
+  },
+  {
+    "filename": "Inventaire_tapis_couleur_Office National de l’Artisanat, Catalogue de tapis.xlsx",
+    "file_size_kb": 12149.8,
+    "worksheets": [
+      {
+        "sheet_name": "Inventaire tapis couleur",
+        "max_row": 67,
+        "max_column": 6,
+        "columns": [
+          {
+            "name": "N°",
+            "non_null": 66,
+            "null": 0,
+            "unique_values": 66,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Photo",
+            "non_null": 0,
+            "null": 66,
+            "unique_values": 0,
+            "pct_missing": 100.0
+          },
+          {
+            "name": "Désignation",
+            "non_null": 66,
+            "null": 0,
+            "unique_values": 66,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Description (catégorie incluse)",
+            "non_null": 66,
+            "null": 0,
+            "unique_values": 43,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Région",
+            "non_null": 66,
+            "null": 0,
+            "unique_values": 12,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Source",
+            "non_null": 66,
+            "null": 0,
+            "unique_values": 66,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "N°",
+          "Photo",
+          "Désignation",
+          "Description (catégorie incluse)",
+          "Région",
+          "Source"
+        ],
+        "total_records": 66,
+        "empty_rows": 0,
+        "images_in_sheet": 66,
+        "hyperlinks": 0,
+        "data_quality_issues": [
+          "Column 'Photo': 100.0% missing"
+        ],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [
+          "Kairouan",
+          "Denden",
+          "Bizerte",
+          "Sahel",
+          "Kroumirie",
+          "Gabès",
+          "Tradition berbère — région non précisée",
+          "Gafsa",
+          "Mergoum — région non précisée",
+          "Oudhref (Gabès)",
+          "Sfax",
+          "Djerba"
+        ],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "N°": "1",
+            "Désignation": "Tapis traditionnel — modèle 01",
+            "Description (catégorie incluse)": "Tapis de Kairouan à médaillon central ou décor géométrique, bordures multiples et dominante brun foncé et beige.",
+            "Région": "Kairouan",
+            "Source": "Office National de l’Artisanat, Catalogue de tapis, PDF p. 3"
+          },
+          {
+            "N°": "2",
+            "Désignation": "Tapis traditionnel — modèle 02",
+            "Description (catégorie incluse)": "Tapis de Kairouan à médaillon central ou décor géométrique, bordures multiples et dominante rouge et brun foncé.",
+            "Région": "Kairouan",
+            "Source": "Office National de l’Artisanat, Catalogue de tapis, PDF p. 4"
+          },
+          {
+            "N°": "3",
+            "Désignation": "Tapis traditionnel — modèle 03",
+            "Description (catégorie incluse)": "Tapis de Kairouan à médaillon central ou décor géométrique, bordures multiples et dominante ocre.",
+            "Région": "Kairouan",
+            "Source": "Office National de l’Artisanat, Catalogue de tapis, PDF p. 5"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Notes et méthode",
+        "max_row": 7,
+        "max_column": 2,
+        "columns": [
+          {
+            "name": "Rubrique",
+            "non_null": 6,
+            "null": 0,
+            "unique_values": 6,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Précision",
+            "non_null": 6,
+            "null": 0,
+            "unique_values": 6,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "Rubrique",
+          "Précision"
+        ],
+        "total_records": 6,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "Rubrique": "Ouvrage",
+            "Précision": "Catalogue de tapis illustrés — Office National de l’Artisanat Tunisien"
+          },
+          {
+            "Rubrique": "Source",
+            "Précision": "E-4-20257.pdf fourni par l’utilisateur"
+          },
+          {
+            "Rubrique": "Étendue",
+            "Précision": "66 planches de modèles, pages PDF 3 à 68 incluses"
+          }
+        ],
+        "duplicate_rows": 0
+      }
+    ],
+    "total_embedded_images": 66,
+    "embedded_image_details": [
+      {
+        "internal_path": "xl/media/image1.jpg",
+        "format": "JPEG",
+        "width": 654,
+        "height": 880,
+        "size_bytes": 237609,
+        "md5": "ee0529571ba99bf576011177f76f8d9e"
+      },
+      {
+        "internal_path": "xl/media/image2.jpg",
+        "format": "JPEG",
+        "width": 654,
+        "height": 880,
+        "size_bytes": 196289,
+        "md5": "eea1fddaf00a272bdee64793e5c339a8"
+      },
+      {
+        "internal_path": "xl/media/image3.jpg",
+        "format": "JPEG",
+        "width": 654,
+        "height": 880,
+        "size_bytes": 238087,
+        "md5": "c2bb49a6b5bd5530cb2e6409387ad970"
+      },
+      {
+        "internal_path": "xl/media/image4.jpg",
+        "format": "JPEG",
+        "width": 644,
+        "height": 880,
+        "size_bytes": 228606,
+        "md5": "699a04d6397ecd5f6ffada66e64d1a52"
+      },
+      {
+        "internal_path": "xl/media/image5.jpg",
+        "format": "JPEG",
+        "width": 646,
+        "height": 880,
+        "size_bytes": 219113,
+        "md5": "dccb6b0504fc4147b01bd45910b68ff6"
+      },
+      {
+        "internal_path": "xl/media/image6.jpg",
+        "format": "JPEG",
+        "width": 646,
+        "height": 880,
+        "size_bytes": 209280,
+        "md5": "79cb8a3677fe82bb558f13b11248a621"
+      },
+      {
+        "internal_path": "xl/media/image7.jpg",
+        "format": "JPEG",
+        "width": 646,
+        "height": 880,
+        "size_bytes": 189683,
+        "md5": "79d5496d396087e616904dab36cf8491"
+      },
+      {
+        "internal_path": "xl/media/image8.jpg",
+        "format": "JPEG",
+        "width": 654,
+        "height": 880,
+        "size_bytes": 198383,
+        "md5": "d4132ad5402f3019056effaa8e79ef44"
+      },
+      {
+        "internal_path": "xl/media/image9.jpg",
+        "format": "JPEG",
+        "width": 644,
+        "height": 880,
+        "size_bytes": 228392,
+        "md5": "aa74c1c42daf04d1cf16ebb493b1c237"
+      },
+      {
+        "internal_path": "xl/media/image10.jpg",
+        "format": "JPEG",
+        "width": 644,
+        "height": 880,
+        "size_bytes": 213204,
+        "md5": "77bcd91a523be510047c402b68911f5d"
+      },
+      {
+        "internal_path": "xl/media/image11.jpg",
+        "format": "JPEG",
+        "width": 650,
+        "height": 880,
+        "size_bytes": 187191,
+        "md5": "5a259bc72485d661d36ee6840940fa4c"
+      },
+      {
+        "internal_path": "xl/media/image12.jpg",
+        "format": "JPEG",
+        "width": 650,
+        "height": 880,
+        "size_bytes": 166251,
+        "md5": "1fa775b4e811a1f4ed72616c10055862"
+      },
+      {
+        "internal_path": "xl/media/image13.jpg",
+        "format": "JPEG",
+        "width": 646,
+        "height": 880,
+        "size_bytes": 215803,
+        "md5": "00cae3e6156a0a3fed14e8e1ba137765"
+      },
+      {
+        "internal_path": "xl/media/image14.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 201831,
+        "md5": "6d1b907c4160a5ff9846eedcebf5cc2f"
+      },
+      {
+        "internal_path": "xl/media/image15.jpg",
+        "format": "JPEG",
+        "width": 648,
+        "height": 880,
+        "size_bytes": 202755,
+        "md5": "64436c067a628dbea4f35dc5d9688787"
+      },
+      {
+        "internal_path": "xl/media/image16.jpg",
+        "format": "JPEG",
+        "width": 644,
+        "height": 880,
+        "size_bytes": 218495,
+        "md5": "922d1dbe9ac0b25605a3e02b4cbc8364"
+      },
+      {
+        "internal_path": "xl/media/image17.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 222541,
+        "md5": "78cfd21489398a77e94e02a75a6c1d1c"
+      },
+      {
+        "internal_path": "xl/media/image18.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 212470,
+        "md5": "7f76c108bff29b5a6adb732be54e1444"
+      },
+      {
+        "internal_path": "xl/media/image19.jpg",
+        "format": "JPEG",
+        "width": 646,
+        "height": 880,
+        "size_bytes": 218185,
+        "md5": "6f8f4d8121811aac1a14b0ec158f4d7b"
+      },
+      {
+        "internal_path": "xl/media/image20.jpg",
+        "format": "JPEG",
+        "width": 654,
+        "height": 880,
+        "size_bytes": 145276,
+        "md5": "4a847fd0515d548e3d3187a715b4c0f8"
+      },
+      {
+        "internal_path": "xl/media/image21.jpg",
+        "format": "JPEG",
+        "width": 658,
+        "height": 880,
+        "size_bytes": 190735,
+        "md5": "7717ce10f979bf0f2c8bd67bc7660bf8"
+      },
+      {
+        "internal_path": "xl/media/image22.jpg",
+        "format": "JPEG",
+        "width": 651,
+        "height": 880,
+        "size_bytes": 215178,
+        "md5": "5fb8aa79d2da1d2db50b49693971bece"
+      },
+      {
+        "internal_path": "xl/media/image23.jpg",
+        "format": "JPEG",
+        "width": 651,
+        "height": 880,
+        "size_bytes": 166474,
+        "md5": "daf00ff320785a7321efc96754befcdf"
+      },
+      {
+        "internal_path": "xl/media/image24.jpg",
+        "format": "JPEG",
+        "width": 651,
+        "height": 880,
+        "size_bytes": 198337,
+        "md5": "decf710b340a68637942f5245a2db0e3"
+      },
+      {
+        "internal_path": "xl/media/image25.jpg",
+        "format": "JPEG",
+        "width": 651,
+        "height": 880,
+        "size_bytes": 215044,
+        "md5": "2a92c7d0cea0346793241ecaf0b5e55e"
+      },
+      {
+        "internal_path": "xl/media/image26.jpg",
+        "format": "JPEG",
+        "width": 651,
+        "height": 880,
+        "size_bytes": 209794,
+        "md5": "fea1a86252df462ec49e0e0b782404da"
+      },
+      {
+        "internal_path": "xl/media/image27.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 196305,
+        "md5": "157de7f6f9d803bac403b37764e13946"
+      },
+      {
+        "internal_path": "xl/media/image28.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 185302,
+        "md5": "2c961996d574bc45b28ccf4e32f97d9e"
+      },
+      {
+        "internal_path": "xl/media/image29.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 141223,
+        "md5": "185c8606a8abe22aeddd759d6162d68d"
+      },
+      {
+        "internal_path": "xl/media/image30.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 148960,
+        "md5": "d1d4eaaf4bedd67a9a2e0ef503de77a0"
+      },
+      {
+        "internal_path": "xl/media/image31.jpg",
+        "format": "JPEG",
+        "width": 648,
+        "height": 880,
+        "size_bytes": 180680,
+        "md5": "69ab1fdfaa34c964bb2d7d532272c075"
+      },
+      {
+        "internal_path": "xl/media/image32.jpg",
+        "format": "JPEG",
+        "width": 658,
+        "height": 880,
+        "size_bytes": 176928,
+        "md5": "7cc8b4a06f7b6c265f84f9f261d5849d"
+      },
+      {
+        "internal_path": "xl/media/image33.jpg",
+        "format": "JPEG",
+        "width": 658,
+        "height": 880,
+        "size_bytes": 228246,
+        "md5": "2a97a07a9c2a9194301a15fd09dd562a"
+      },
+      {
+        "internal_path": "xl/media/image34.jpg",
+        "format": "JPEG",
+        "width": 658,
+        "height": 880,
+        "size_bytes": 129205,
+        "md5": "a0a96d11770112a6c6d298b579ad2a6a"
+      },
+      {
+        "internal_path": "xl/media/image35.jpg",
+        "format": "JPEG",
+        "width": 658,
+        "height": 880,
+        "size_bytes": 162112,
+        "md5": "8d72f9da8ca0c527026f9dd720f2d4fd"
+      },
+      {
+        "internal_path": "xl/media/image36.jpg",
+        "format": "JPEG",
+        "width": 658,
+        "height": 880,
+        "size_bytes": 156930,
+        "md5": "570ef5096a7d6800b370464e007841c6"
+      },
+      {
+        "internal_path": "xl/media/image37.jpg",
+        "format": "JPEG",
+        "width": 646,
+        "height": 880,
+        "size_bytes": 234987,
+        "md5": "8a60a707fcc62dc4837d6b5c51af8cd4"
+      },
+      {
+        "internal_path": "xl/media/image38.jpg",
+        "format": "JPEG",
+        "width": 646,
+        "height": 880,
+        "size_bytes": 142829,
+        "md5": "92dafde8ff65cc810773019d1a4bf98d"
+      },
+      {
+        "internal_path": "xl/media/image39.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 201483,
+        "md5": "3a8c4970970eafe126a05b28fd4b80e4"
+      },
+      {
+        "internal_path": "xl/media/image40.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 228568,
+        "md5": "7ddb118121fcbb80716029e95009d0f7"
+      },
+      {
+        "internal_path": "xl/media/image41.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 150031,
+        "md5": "93fbc1effd5afd2441630b1eb4158c70"
+      },
+      {
+        "internal_path": "xl/media/image42.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 226300,
+        "md5": "d0fc95f82fd59a994baf9a8f97bafd46"
+      },
+      {
+        "internal_path": "xl/media/image43.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 234498,
+        "md5": "676cb89074bbd941e38835a87744774e"
+      },
+      {
+        "internal_path": "xl/media/image44.jpg",
+        "format": "JPEG",
+        "width": 653,
+        "height": 880,
+        "size_bytes": 146674,
+        "md5": "355346c1e4da01c37615e9701822648a"
+      },
+      {
+        "internal_path": "xl/media/image45.jpg",
+        "format": "JPEG",
+        "width": 648,
+        "height": 880,
+        "size_bytes": 224444,
+        "md5": "15e97e86ccca2878da08c1f5417a7e37"
+      },
+      {
+        "internal_path": "xl/media/image46.jpg",
+        "format": "JPEG",
+        "width": 648,
+        "height": 880,
+        "size_bytes": 194471,
+        "md5": "c997c9edf24601c189b35349beed3c65"
+      },
+      {
+        "internal_path": "xl/media/image47.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 173864,
+        "md5": "21430658ccc7cb8a7d1aa2191271bb6b"
+      },
+      {
+        "internal_path": "xl/media/image48.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 153583,
+        "md5": "8601298344486f77a44b7b732627fb2f"
+      },
+      {
+        "internal_path": "xl/media/image49.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 120176,
+        "md5": "593b24135dd6818e47535e6b83bc82f3"
+      },
+      {
+        "internal_path": "xl/media/image50.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 133825,
+        "md5": "0f2473ae8b8c3601eaa5b493e00982be"
+      },
+      {
+        "internal_path": "xl/media/image51.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 133498,
+        "md5": "1ecbbfbc049476209d405a09d1e87841"
+      },
+      {
+        "internal_path": "xl/media/image52.jpg",
+        "format": "JPEG",
+        "width": 656,
+        "height": 880,
+        "size_bytes": 169064,
+        "md5": "a22185372bd6120d9b965068464b00f0"
+      },
+      {
+        "internal_path": "xl/media/image54.jpg",
+        "format": "JPEG",
+        "width": 637,
+        "height": 880,
+        "size_bytes": 155764,
+        "md5": "eb4fb0e4b0bd755c89c5066c836062bf"
+      },
+      {
+        "internal_path": "xl/media/image55.jpg",
+        "format": "JPEG",
+        "width": 637,
+        "height": 880,
+        "size_bytes": 161940,
+        "md5": "49a251ac837ebfe234aff3874de0ecff"
+      },
+      {
+        "internal_path": "xl/media/image56.jpg",
+        "format": "JPEG",
+        "width": 637,
+        "height": 880,
+        "size_bytes": 174714,
+        "md5": "523e0fdb0aab7f603c2ef0bb5689c4fb"
+      },
+      {
+        "internal_path": "xl/media/image57.jpg",
+        "format": "JPEG",
+        "width": 637,
+        "height": 880,
+        "size_bytes": 120045,
+        "md5": "8a551355e3589deeee461cc7ad13eb9c"
+      },
+      {
+        "internal_path": "xl/media/image58.jpg",
+        "format": "JPEG",
+        "width": 652,
+        "height": 880,
+        "size_bytes": 173833,
+        "md5": "a250867e2d6bdc1a9371e7ce0b37aaf6"
+      },
+      {
+        "internal_path": "xl/media/image59.jpg",
+        "format": "JPEG",
+        "width": 652,
+        "height": 880,
+        "size_bytes": 235589,
+        "md5": "9a6830e21c8c814a4935d15360137f5b"
+      },
+      {
+        "internal_path": "xl/media/image60.jpg",
+        "format": "JPEG",
+        "width": 642,
+        "height": 880,
+        "size_bytes": 249305,
+        "md5": "85a6a8004eec4ffc021a262d0bc75f7f"
+      },
+      {
+        "internal_path": "xl/media/image61.jpg",
+        "format": "JPEG",
+        "width": 642,
+        "height": 880,
+        "size_bytes": 229889,
+        "md5": "b2436c76ba16f1920d6c3b6543bb4756"
+      },
+      {
+        "internal_path": "xl/media/image62.jpg",
+        "format": "JPEG",
+        "width": 642,
+        "height": 880,
+        "size_bytes": 237832,
+        "md5": "357ff6e9b76f229a152dedacf99dbe28"
+      },
+      {
+        "internal_path": "xl/media/image53.jpg",
+        "format": "JPEG",
+        "width": 637,
+        "height": 880,
+        "size_bytes": 153877,
+        "md5": "f86597f9a0eb70baae2615cb6947e946"
+      },
+      {
+        "internal_path": "xl/media/image64.jpg",
+        "format": "JPEG",
+        "width": 642,
+        "height": 880,
+        "size_bytes": 112715,
+        "md5": "9283b741780d13bd6e2627cba0a1ed78"
+      },
+      {
+        "internal_path": "xl/media/image65.jpg",
+        "format": "JPEG",
+        "width": 642,
+        "height": 880,
+        "size_bytes": 115848,
+        "md5": "625a05ae60a27e54f603c962fc853f5c"
+      },
+      {
+        "internal_path": "xl/media/image66.jpg",
+        "format": "JPEG",
+        "width": 642,
+        "height": 880,
+        "size_bytes": 201326,
+        "md5": "cb1ac603516414dd846915c8ba71da2a"
+      },
+      {
+        "internal_path": "xl/media/image63.jpg",
+        "format": "JPEG",
+        "width": 642,
+        "height": 880,
+        "size_bytes": 174285,
+        "md5": "4260adc3e40fff247c9423f6d127a404"
+      }
+    ]
+  },
+  {
+    "filename": "tradtionnel (1).xlsx",
+    "file_size_kb": 15345.6,
+    "worksheets": [
+      {
+        "sheet_name": "Costumes traditionnels féminins",
+        "max_row": 14,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "unnamed",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_2",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 13,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_3",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 13,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_4",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 13,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_5",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 3,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "total_records": 13,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "unnamed": "Photo",
+            "unnamed_2": "Désignation",
+            "unnamed_3": "Description",
+            "unnamed_4": "Région",
+            "unnamed_5": "Source"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Fouta et blouza",
+            "unnamed_3": "Costume féminin composé d'un haut brodé et d'une pièce de tissu drapée.",
+            "unnamed_4": "Sahel",
+            "unnamed_5": "ONAT"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Keswa kbira",
+            "unnamed_3": "Costume cérémoniel féminin richement orné de broderies métalliques.",
+            "unnamed_4": "Tunis",
+            "unnamed_5": "ONAT"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Costumes traditionnelmasculins ",
+        "max_row": 9,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "Photo",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 1,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Désignation",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 8,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Description",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 8,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Région",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 7,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "Source",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "Photo",
+          "Désignation",
+          "Description",
+          "Région",
+          "Source"
+        ],
+        "total_records": 8,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [
+          "Toute la Tunisie",
+          "Tunis",
+          "Nord-ouest, centre et sud",
+          "Centre et sud",
+          "Plusieurs régions",
+          "Sud tunisien",
+          "Tunis et autres villes"
+        ],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "Photo": "#VALUE!",
+            "Désignation": "Jebba",
+            "Description": "Long vêtement masculin de cérémonie ou de fête.",
+            "Région": "Toute la Tunisie",
+            "Source": "ONAT"
+          },
+          {
+            "Photo": "#VALUE!",
+            "Désignation": "Chéchia",
+            "Description": "Couvre-chef traditionnel confectionné en feutre.",
+            "Région": "Tunis",
+            "Source": "ONAT"
+          },
+          {
+            "Photo": "#VALUE!",
+            "Désignation": "Burnous",
+            "Description": "Manteau de laine ample avec capuche.",
+            "Région": "Nord-ouest, centre et sud",
+            "Source": "ONAT"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Bijoux et parrures",
+        "max_row": 12,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "unnamed",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_2",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 11,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_3",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 11,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_4",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 10,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_5",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 3,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "total_records": 11,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "unnamed": "Photo",
+            "unnamed_2": "Désignation",
+            "unnamed_3": "Description",
+            "unnamed_4": "Région",
+            "unnamed_5": "Source"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Khlel",
+            "unnamed_3": "Fibule métallique maintenant les vêtements drapés.",
+            "unnamed_4": "Sud, Djerba",
+            "unnamed_5": "ONAT"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Khomsa",
+            "unnamed_3": "Pendentif en forme de main, traditionnellement protecteur.",
+            "unnamed_4": "Toute la Tunisie",
+            "unnamed_5": "ONAT"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Bois sculpté, objets domestique",
+        "max_row": 9,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "unnamed",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_2",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 8,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_3",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 8,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_4",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 6,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_5",
+            "non_null": 8,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "total_records": 8,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "unnamed": "Photo",
+            "unnamed_2": "Désignation",
+            "unnamed_3": "Description",
+            "unnamed_4": "Région",
+            "unnamed_5": "Source"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Bol en bois d'olivier",
+            "unnamed_3": "Récipient tourné ou sculpté dans le bois d'olivier.",
+            "unnamed_4": "Sahel, Sfax",
+            "unnamed_5": "ONAT"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Mortier et pilon en bois",
+            "unnamed_3": "Ustensile servant à écraser épices et ingrédients.",
+            "unnamed_4": "Plusieurs régions",
+            "unnamed_5": "ONAT"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Cuir et maroquinerie",
+        "max_row": 8,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "unnamed",
+            "non_null": 7,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_2",
+            "non_null": 7,
+            "null": 0,
+            "unique_values": 7,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_3",
+            "non_null": 7,
+            "null": 0,
+            "unique_values": 7,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_4",
+            "non_null": 7,
+            "null": 0,
+            "unique_values": 5,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_5",
+            "non_null": 7,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "total_records": 7,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "unnamed": "Photo",
+            "unnamed_2": "Désignation",
+            "unnamed_3": "Description",
+            "unnamed_4": "Région",
+            "unnamed_5": "Source"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Sac en cuir traditionnel",
+            "unnamed_3": "Accessoire confectionné et cousu à la main.",
+            "unnamed_4": "Tunis et autres régions",
+            "unnamed_5": "ONAT"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Pochette brodée en cuir",
+            "unnamed_3": "Petit sac décoré de motifs cousus ou gravés.",
+            "unnamed_4": "Plusieurs régions",
+            "unnamed_5": "ONAT"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Tapis et tissages",
+        "max_row": 14,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "unnamed",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_2",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 13,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_3",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 13,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_4",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 8,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_5",
+            "non_null": 13,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "total_records": 13,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "unnamed": "Photo",
+            "unnamed_2": "Désignation",
+            "unnamed_3": "Description",
+            "unnamed_4": "Région",
+            "unnamed_5": "Source"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Tapis de Kairouan",
+            "unnamed_3": "Tapis à points noués, à motifs floraux ou géométriques.",
+            "unnamed_4": "Kairouan",
+            "unnamed_5": "ONAT"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Mergoum",
+            "unnamed_3": "Tissage de laine à motifs géométriques colorés.",
+            "unnamed_4": "Oudhref, Gabès et centre",
+            "unnamed_5": "ONAT"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Poterie et céramique",
+        "max_row": 12,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "unnamed",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_2",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 11,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_3",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 11,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_4",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 8,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_5",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 3,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "total_records": 11,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "unnamed": "Photo",
+            "unnamed_2": "Désignation",
+            "unnamed_3": "Description",
+            "unnamed_4": "Région",
+            "unnamed_5": "Source"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Poterie de Sejnane",
+            "unnamed_3": "Terre cuite modelée à la main et décorée de motifs géométriques.",
+            "unnamed_4": "Sejnane, Bizerte",
+            "unnamed_5": "UNESCO"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Figurine animalière de Sejnane",
+            "unnamed_3": "Petit objet sculpté en argile, souvent représentant un animal.",
+            "unnamed_4": "Sejnane",
+            "unnamed_5": "UNESCO"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Vannerie et fibres végétales ",
+        "max_row": 12,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "unnamed",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_2",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 11,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_3",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 11,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_4",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 7,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_5",
+            "non_null": 11,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "total_records": 11,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "unnamed": "Photo",
+            "unnamed_2": "Désignation",
+            "unnamed_3": "Description",
+            "unnamed_4": "Région",
+            "unnamed_5": "Source"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Couffin",
+            "unnamed_3": "Panier tressé employé notamment pour transporter des achats.",
+            "unnamed_4": "Sud, plusieurs régions",
+            "unnamed_5": "ONAT"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Hsira",
+            "unnamed_3": "Natte de jonc destinée au couchage ou au sol.",
+            "unnamed_4": "Nabeul",
+            "unnamed_5": "ONAT"
+          }
+        ],
+        "duplicate_rows": 0
+      },
+      {
+        "sheet_name": "Cuivre, métaux et ferronnerie ",
+        "max_row": 11,
+        "max_column": 5,
+        "columns": [
+          {
+            "name": "unnamed",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_2",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 10,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_3",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 10,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_4",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 5,
+            "pct_missing": 0.0
+          },
+          {
+            "name": "unnamed_5",
+            "non_null": 10,
+            "null": 0,
+            "unique_values": 2,
+            "pct_missing": 0.0
+          }
+        ],
+        "column_names": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "total_records": 10,
+        "empty_rows": 0,
+        "images_in_sheet": 0,
+        "hyperlinks": 0,
+        "data_quality_issues": [],
+        "categories_found": [],
+        "subcategories_found": [],
+        "regions_found": [],
+        "materials_found": [],
+        "sample_rows": [
+          {
+            "unnamed": "Photo",
+            "unnamed_2": "Désignation",
+            "unnamed_3": "Description",
+            "unnamed_4": "Région",
+            "unnamed_5": "Source"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Plateau en cuivre",
+            "unnamed_3": "Plateau martelé, gravé ou ciselé, employé pour le service.",
+            "unnamed_4": "Tunis, Kairouan",
+            "unnamed_5": "ONAT"
+          },
+          {
+            "unnamed": "#VALUE!",
+            "unnamed_2": "Cafetière en cuivre",
+            "unnamed_3": "Récipient métallique traditionnel pour le café.",
+            "unnamed_4": "Plusieurs régions",
+            "unnamed_5": "ONAT"
+          }
+        ],
+        "duplicate_rows": 0
+      }
+    ],
+    "total_embedded_images": 84,
+    "embedded_image_details": [
+      {
+        "internal_path": "xl/media/image12.jpeg",
+        "format": "JPEG",
+        "width": 1147,
+        "height": 860,
+        "size_bytes": 122066,
+        "md5": "41936620d55103268d8f82bc74322154"
+      },
+      {
+        "internal_path": "xl/media/image1.jpeg",
+        "format": "JPEG",
+        "width": 342,
+        "height": 433,
+        "size_bytes": 44987,
+        "md5": "f066f75c414edd23568588f590a116ce"
+      },
+      {
+        "internal_path": "xl/media/image2.jpeg",
+        "format": "JPEG",
+        "width": 720,
+        "height": 807,
+        "size_bytes": 160857,
+        "md5": "8df010b73c51e452dfdb0d59b49cf8f0"
+      },
+      {
+        "internal_path": "xl/media/image3.jpeg",
+        "format": "JPEG",
+        "width": 492,
+        "height": 500,
+        "size_bytes": 56958,
+        "md5": "7f01e9a13ae672f7d6934349c6576c34"
+      },
+      {
+        "internal_path": "xl/media/image4.jpeg",
+        "format": "JPEG",
+        "width": 736,
+        "height": 920,
+        "size_bytes": 126943,
+        "md5": "89298ed37256a55735832fca9dfef23c"
+      },
+      {
+        "internal_path": "xl/media/image5.jpeg",
+        "format": "JPEG",
+        "width": 736,
+        "height": 920,
+        "size_bytes": 207592,
+        "md5": "158d80affe84d53121b863154135fe72"
+      },
+      {
+        "internal_path": "xl/media/image6.jpeg",
+        "format": "JPEG",
+        "width": 960,
+        "height": 960,
+        "size_bytes": 244108,
+        "md5": "0a7d72ba43f78f9ddf102478eb7ebae5"
+      },
+      {
+        "internal_path": "xl/media/image7.jpeg",
+        "format": "JPEG",
+        "width": 736,
+        "height": 921,
+        "size_bytes": 182875,
+        "md5": "798ac100e680ffb46b2e140d4f324fac"
+      },
+      {
+        "internal_path": "xl/media/image8.jpeg",
+        "format": "JPEG",
+        "width": 1019,
+        "height": 1200,
+        "size_bytes": 310743,
+        "md5": "71636947f7d58daf7925f5798f182d14"
+      },
+      {
+        "internal_path": "xl/media/image9.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 367301,
+        "md5": "358f0966c02fb1d5eb34fbcd8e4ce003"
+      },
+      {
+        "internal_path": "xl/media/image10.jpeg",
+        "format": "JPEG",
+        "width": 993,
+        "height": 1200,
+        "size_bytes": 273783,
+        "md5": "530f2b85014bcd22e5099c730f72d742"
+      },
+      {
+        "internal_path": "xl/media/image11.jpeg",
+        "format": "JPEG",
+        "width": 1147,
+        "height": 860,
+        "size_bytes": 81958,
+        "md5": "78418da7dd56b1ea189f37e4495981c5"
+      },
+      {
+        "internal_path": "xl/media/image13.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1536,
+        "size_bytes": 210619,
+        "md5": "bc636debd6013a2e290ffba16e8922d6"
+      },
+      {
+        "internal_path": "xl/media/image14.jpeg",
+        "format": "JPEG",
+        "width": 500,
+        "height": 500,
+        "size_bytes": 28451,
+        "md5": "2ed7adb234ed9be13d8d3b9457a986ff"
+      },
+      {
+        "internal_path": "xl/media/image15.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 76803,
+        "md5": "ac373aad5af04f47ae4223937137a879"
+      },
+      {
+        "internal_path": "xl/media/image16.jpeg",
+        "format": "JPEG",
+        "width": 480,
+        "height": 640,
+        "size_bytes": 64525,
+        "md5": "806215def55297669408af1d5327c015"
+      },
+      {
+        "internal_path": "xl/media/image17.jpeg",
+        "format": "JPEG",
+        "width": 624,
+        "height": 960,
+        "size_bytes": 157612,
+        "md5": "e617fcc1c355535176cfb91117436816"
+      },
+      {
+        "internal_path": "xl/media/image18.jpeg",
+        "format": "JPEG",
+        "width": 1200,
+        "height": 798,
+        "size_bytes": 127882,
+        "md5": "f8e099ce9fd72b8fa8be8d5b0cc94fc7"
+      },
+      {
+        "internal_path": "xl/media/image19.jpeg",
+        "format": "JPEG",
+        "width": 880,
+        "height": 616,
+        "size_bytes": 124378,
+        "md5": "8d6d3fd463803b73eba1ab48683cd4d5"
+      },
+      {
+        "internal_path": "xl/media/image20.png",
+        "format": "PNG",
+        "width": 381,
+        "height": 492,
+        "size_bytes": 203576,
+        "md5": "be1a7bbceab4a529ea6968e8bccf86be"
+      },
+      {
+        "internal_path": "xl/media/image21.jpeg",
+        "format": "JPEG",
+        "width": 936,
+        "height": 936,
+        "size_bytes": 181569,
+        "md5": "24d8c81fce0a3e7f4be2a44204664d57"
+      },
+      {
+        "internal_path": "xl/media/image22.jpeg",
+        "format": "JPEG",
+        "width": 1069,
+        "height": 860,
+        "size_bytes": 171588,
+        "md5": "1bcf84003711cc98ff9a7146527834f7"
+      },
+      {
+        "internal_path": "xl/media/image23.jpeg",
+        "format": "JPEG",
+        "width": 1250,
+        "height": 833,
+        "size_bytes": 112822,
+        "md5": "a5bc09855c567cb803b1068de069e7d3"
+      },
+      {
+        "internal_path": "xl/media/image24.jpeg",
+        "format": "JPEG",
+        "width": 1083,
+        "height": 860,
+        "size_bytes": 167825,
+        "md5": "14e4b8b953f84e0edb50914c2cf296d8"
+      },
+      {
+        "internal_path": "xl/media/image25.jpeg",
+        "format": "JPEG",
+        "width": 1280,
+        "height": 720,
+        "size_bytes": 183434,
+        "md5": "333a9ac4afe22cc2f1e67640bc4edb86"
+      },
+      {
+        "internal_path": "xl/media/image26.jpeg",
+        "format": "JPEG",
+        "width": 768,
+        "height": 552,
+        "size_bytes": 104139,
+        "md5": "87ffb515a2c7e2fcd07ecedfd2d760f9"
+      },
+      {
+        "internal_path": "xl/media/image27.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 891,
+        "size_bytes": 115871,
+        "md5": "61c27bd532327d5936c97c90684136c9"
+      },
+      {
+        "internal_path": "xl/media/image28.jpeg",
+        "format": "JPEG",
+        "width": 736,
+        "height": 920,
+        "size_bytes": 187185,
+        "md5": "4b81f5aca9e832772802268c62809b5e"
+      },
+      {
+        "internal_path": "xl/media/image29.jpeg",
+        "format": "JPEG",
+        "width": 1310,
+        "height": 860,
+        "size_bytes": 141061,
+        "md5": "720d45653948e703cde907170ecb4ec9"
+      },
+      {
+        "internal_path": "xl/media/image30.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1150,
+        "size_bytes": 279959,
+        "md5": "af801d4b3c2c8bb58add38f332b0da98"
+      },
+      {
+        "internal_path": "xl/media/image31.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 106055,
+        "md5": "90958ff1215401b0675cfd0e1bc6adb8"
+      },
+      {
+        "internal_path": "xl/media/image32.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 92475,
+        "md5": "8c3c3933b53defdcc51ba1b57ad1884f"
+      },
+      {
+        "internal_path": "xl/media/image33.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 175475,
+        "md5": "fd6ad335f637ae586808584340100bb3"
+      },
+      {
+        "internal_path": "xl/media/image34.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 205885,
+        "md5": "dc47a4f5000119d80e0d0a134c30558d"
+      },
+      {
+        "internal_path": "xl/media/image35.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1001,
+        "size_bytes": 192662,
+        "md5": "19c0e018ec3a0d64c3fa6d6d643cca1e"
+      },
+      {
+        "internal_path": "xl/media/image36.jpeg",
+        "format": "JPEG",
+        "width": 1129,
+        "height": 860,
+        "size_bytes": 341226,
+        "md5": "f284756af28a7f9b4c351ba36b0c6187"
+      },
+      {
+        "internal_path": "xl/media/image37.jpeg",
+        "format": "JPEG",
+        "width": 1290,
+        "height": 860,
+        "size_bytes": 170083,
+        "md5": "9b58941d450324e363b4346a20ff63eb"
+      },
+      {
+        "internal_path": "xl/media/image38.jpeg",
+        "format": "JPEG",
+        "width": 1528,
+        "height": 860,
+        "size_bytes": 305478,
+        "md5": "b034cd71795b4610b22d7164e769ee11"
+      },
+      {
+        "internal_path": "xl/media/image39.jpeg",
+        "format": "JPEG",
+        "width": 1151,
+        "height": 860,
+        "size_bytes": 206233,
+        "md5": "f82f1c7c9797edb125ec70638f98f38d"
+      },
+      {
+        "internal_path": "xl/media/image40.jpeg",
+        "format": "JPEG",
+        "width": 735,
+        "height": 616,
+        "size_bytes": 85324,
+        "md5": "524e1ecbef9d400787ff17918c333b01"
+      },
+      {
+        "internal_path": "xl/media/image41.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1533,
+        "size_bytes": 684553,
+        "md5": "70495291c6bb5c1be726cd092a7fe731"
+      },
+      {
+        "internal_path": "xl/media/image42.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 460447,
+        "md5": "73159581779218d1788635a8dc798fdc"
+      },
+      {
+        "internal_path": "xl/media/image43.jpeg",
+        "format": "JPEG",
+        "width": 1282,
+        "height": 860,
+        "size_bytes": 181891,
+        "md5": "638b2eb6b1f9f3358b4c20b195cd5229"
+      },
+      {
+        "internal_path": "xl/media/image44.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 368577,
+        "md5": "58a521c9b92e4911f0ea729c9e8922df"
+      },
+      {
+        "internal_path": "xl/media/image45.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 331198,
+        "md5": "f2c4fd05144f3880b3bf7d77bd303deb"
+      },
+      {
+        "internal_path": "xl/media/image46.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 269348,
+        "md5": "a21be03f022d9fc1983dc47c769a29d8"
+      },
+      {
+        "internal_path": "xl/media/image47.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 156727,
+        "md5": "010bf7007b38a17cdcc7ff0e7930061a"
+      },
+      {
+        "internal_path": "xl/media/image48.jpeg",
+        "format": "JPEG",
+        "width": 800,
+        "height": 600,
+        "size_bytes": 152354,
+        "md5": "c394638d195e1e7b1351b2d1a3cee583"
+      },
+      {
+        "internal_path": "xl/media/image49.jpeg",
+        "format": "JPEG",
+        "width": 735,
+        "height": 813,
+        "size_bytes": 263632,
+        "md5": "c4cc7bdb718e02620302c34de2f7a6ae"
+      },
+      {
+        "internal_path": "xl/media/image50.jpeg",
+        "format": "JPEG",
+        "width": 736,
+        "height": 736,
+        "size_bytes": 98480,
+        "md5": "6cd5ce18d50a67c65379775a1041389f"
+      },
+      {
+        "internal_path": "xl/media/image51.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 907,
+        "size_bytes": 181290,
+        "md5": "1b0d97dce65826de748bc079ac206092"
+      },
+      {
+        "internal_path": "xl/media/image52.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 170599,
+        "md5": "5800c73f1110fe00ed6ff92ee6af9ab5"
+      },
+      {
+        "internal_path": "xl/media/image53.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 222235,
+        "md5": "3689ff6c2448d0ff71fe5d85b9ba93f3"
+      },
+      {
+        "internal_path": "xl/media/image54.jpeg",
+        "format": "JPEG",
+        "width": 1293,
+        "height": 860,
+        "size_bytes": 200723,
+        "md5": "2a5cab9764a44c19422f1e6e726cfb77"
+      },
+      {
+        "internal_path": "xl/media/image55.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 231191,
+        "md5": "59652a88a59d98742b9c574c14143447"
+      },
+      {
+        "internal_path": "xl/media/image56.jpeg",
+        "format": "JPEG",
+        "width": 1147,
+        "height": 860,
+        "size_bytes": 268940,
+        "md5": "4e20f5ff1c8598aca2ce70156c71445b"
+      },
+      {
+        "internal_path": "xl/media/image57.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 72916,
+        "md5": "e1697e9d295d3036c4d1cf55dc82500e"
+      },
+      {
+        "internal_path": "xl/media/image58.jpeg",
+        "format": "JPEG",
+        "width": 1290,
+        "height": 860,
+        "size_bytes": 190600,
+        "md5": "088271b2a02a01ca0b54d0595591dda3"
+      },
+      {
+        "internal_path": "xl/media/image59.jpeg",
+        "format": "JPEG",
+        "width": 900,
+        "height": 900,
+        "size_bytes": 176377,
+        "md5": "82f8e524547ed18ffe186258a486eb49"
+      },
+      {
+        "internal_path": "xl/media/image60.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 432271,
+        "md5": "f7112ef63fb962c8c05373e5f2bae46f"
+      },
+      {
+        "internal_path": "xl/media/image61.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 131896,
+        "md5": "abc23b0ad41904b19f3d39946e2db68c"
+      },
+      {
+        "internal_path": "xl/media/image62.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 110419,
+        "md5": "b88e4b279a54038b8e38248239b9fef7"
+      },
+      {
+        "internal_path": "xl/media/image63.jpeg",
+        "format": "JPEG",
+        "width": 1290,
+        "height": 860,
+        "size_bytes": 97916,
+        "md5": "38aa58970dbf7d2b077d7a3f72eda2c4"
+      },
+      {
+        "internal_path": "xl/media/image64.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 244235,
+        "md5": "5657505957153aada329c8453082ac7d"
+      },
+      {
+        "internal_path": "xl/media/image65.jpeg",
+        "format": "JPEG",
+        "width": 800,
+        "height": 600,
+        "size_bytes": 70757,
+        "md5": "910efad6f6a9b6ba30e39f24a33eb434"
+      },
+      {
+        "internal_path": "xl/media/image66.jpeg",
+        "format": "JPEG",
+        "width": 1147,
+        "height": 860,
+        "size_bytes": 408398,
+        "md5": "1c1c1213f20632bc023869c904c62feb"
+      },
+      {
+        "internal_path": "xl/media/image68.jpeg",
+        "format": "JPEG",
+        "width": 791,
+        "height": 525,
+        "size_bytes": 148123,
+        "md5": "e4a252ca1791f516ab5840192cdb02af"
+      },
+      {
+        "internal_path": "xl/media/image69.jpeg",
+        "format": "JPEG",
+        "width": 800,
+        "height": 800,
+        "size_bytes": 32137,
+        "md5": "f68abe526595d0624685378e85500777"
+      },
+      {
+        "internal_path": "xl/media/image70.jpeg",
+        "format": "JPEG",
+        "width": 800,
+        "height": 600,
+        "size_bytes": 158995,
+        "md5": "9c276cfc4533f318a469fe4abe98c711"
+      },
+      {
+        "internal_path": "xl/media/image71.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 122424,
+        "md5": "afad44113b32c7dd7d52c1e88337909f"
+      },
+      {
+        "internal_path": "xl/media/image72.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 191558,
+        "md5": "d0ace90fe13d255e1e03f6b4303caa5f"
+      },
+      {
+        "internal_path": "xl/media/image73.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 147903,
+        "md5": "cad6ee048b5f17b6cce3856e7031ab3c"
+      },
+      {
+        "internal_path": "xl/media/image74.jpeg",
+        "format": "JPEG",
+        "width": 1147,
+        "height": 860,
+        "size_bytes": 410012,
+        "md5": "107b7b3e0f7bdeffbb6440851277c2a7"
+      },
+      {
+        "internal_path": "xl/media/image75.jpeg",
+        "format": "JPEG",
+        "width": 600,
+        "height": 463,
+        "size_bytes": 72317,
+        "md5": "aea3c83b70fc000d318e5f8fca9fe65d"
+      },
+      {
+        "internal_path": "xl/media/image76.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 288969,
+        "md5": "d5d7a79c6dc22ad9251ea50bb162f5d4"
+      },
+      {
+        "internal_path": "xl/media/image77.jpeg",
+        "format": "JPEG",
+        "width": 1075,
+        "height": 860,
+        "size_bytes": 46760,
+        "md5": "cfed0302c1cacc219b90330bbc7cf79e"
+      },
+      {
+        "internal_path": "xl/media/image78.jpeg",
+        "format": "JPEG",
+        "width": 1024,
+        "height": 1024,
+        "size_bytes": 111096,
+        "md5": "b95bb6411af2211084b08bf51572dbaa"
+      },
+      {
+        "internal_path": "xl/media/image79.jpeg",
+        "format": "JPEG",
+        "width": 800,
+        "height": 800,
+        "size_bytes": 24062,
+        "md5": "06ab13623e632cb4e1493f3d984b8be8"
+      },
+      {
+        "internal_path": "xl/media/image67.jpeg",
+        "format": "JPEG",
+        "width": 583,
+        "height": 389,
+        "size_bytes": 86789,
+        "md5": "c4eeeb7949c71d305ee34cf0feb65e6d"
+      },
+      {
+        "internal_path": "xl/media/image81.jpeg",
+        "format": "JPEG",
+        "width": 600,
+        "height": 600,
+        "size_bytes": 60745,
+        "md5": "16f0278f77c1335e42102713fc925bde"
+      },
+      {
+        "internal_path": "xl/media/image82.jpeg",
+        "format": "JPEG",
+        "width": 490,
+        "height": 325,
+        "size_bytes": 55246,
+        "md5": "f3559da3fe281bf343641f39e2ccdc57"
+      },
+      {
+        "internal_path": "xl/media/image83.jpeg",
+        "format": "JPEG",
+        "width": 1147,
+        "height": 860,
+        "size_bytes": 337824,
+        "md5": "9025a517f71856bbc9ee55445784d06a"
+      },
+      {
+        "internal_path": "xl/media/image84.jpeg",
+        "format": "JPEG",
+        "width": 1065,
+        "height": 860,
+        "size_bytes": 267509,
+        "md5": "706d4afd8b96b1032887aef6d3c0c0c8"
+      },
+      {
+        "internal_path": "xl/media/image80.jpeg",
+        "format": "JPEG",
+        "width": 1290,
+        "height": 860,
+        "size_bytes": 237002,
+        "md5": "a8b05853577633f9205ee4bdfe936a38"
+      }
+    ]
+  }
+]

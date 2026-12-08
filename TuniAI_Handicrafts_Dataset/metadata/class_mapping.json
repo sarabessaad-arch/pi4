@@ -1,0 +1,454 @@
+{
+  "categories": [
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "name_fr": "Bijoux et parures",
+      "name_en": "Jewelry and adornments"
+    },
+    {
+      "category": "costumes",
+      "category_id": "CAT02",
+      "name_fr": "Costumes traditionnels",
+      "name_en": "Traditional costumes"
+    },
+    {
+      "category": "carpets_textiles",
+      "category_id": "CAT03",
+      "name_fr": "Tapis et textiles",
+      "name_en": "Carpets and textiles"
+    },
+    {
+      "category": "pottery_ceramics",
+      "category_id": "CAT04",
+      "name_fr": "Poterie et céramique",
+      "name_en": "Pottery and ceramics"
+    },
+    {
+      "category": "basketry",
+      "category_id": "CAT05",
+      "name_fr": "Vannerie et fibres végétales",
+      "name_en": "Basketry and plant fibers"
+    },
+    {
+      "category": "leatherwork",
+      "category_id": "CAT06",
+      "name_fr": "Cuir et maroquinerie",
+      "name_en": "Leatherwork"
+    },
+    {
+      "category": "woodwork",
+      "category_id": "CAT07",
+      "name_fr": "Bois sculpté et objets domestiques",
+      "name_en": "Woodwork and domestic objects"
+    },
+    {
+      "category": "metalwork",
+      "category_id": "CAT08",
+      "name_fr": "Cuivre, métaux et ferronnerie",
+      "name_en": "Metalwork and copperware"
+    }
+  ],
+  "subcategories": [
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "fibula",
+      "subcategory_id": "SUB0101",
+      "name_fr": "Fibules",
+      "name_en": "Fibulae"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "necklace",
+      "subcategory_id": "SUB0102",
+      "name_fr": "Colliers",
+      "name_en": "Necklaces"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "bracelet",
+      "subcategory_id": "SUB0103",
+      "name_fr": "Bracelets",
+      "name_en": "Bracelets"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "earring",
+      "subcategory_id": "SUB0104",
+      "name_fr": "Boucles d'oreilles",
+      "name_en": "Earrings"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "pendant",
+      "subcategory_id": "SUB0105",
+      "name_fr": "Pendentifs",
+      "name_en": "Pendants"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "ring",
+      "subcategory_id": "SUB0106",
+      "name_fr": "Bagues",
+      "name_en": "Rings"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "headpiece",
+      "subcategory_id": "SUB0107",
+      "name_fr": "Parures de tête",
+      "name_en": "Headpieces"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "ankle_bracelet",
+      "subcategory_id": "SUB0108",
+      "name_fr": "Chevillères (kholkhal)",
+      "name_en": "Ankle bracelets"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "brooch",
+      "subcategory_id": "SUB0109",
+      "name_fr": "Broches",
+      "name_en": "Brooches"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "pectoral",
+      "subcategory_id": "SUB0110",
+      "name_fr": "Pectoraux",
+      "name_en": "Pectorals"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "diadem",
+      "subcategory_id": "SUB0111",
+      "name_fr": "Diadèmes",
+      "name_en": "Diadems"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "chain",
+      "subcategory_id": "SUB0112",
+      "name_fr": "Chaînes et attaches",
+      "name_en": "Chains"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "amulet",
+      "subcategory_id": "SUB0113",
+      "name_fr": "Amulettes",
+      "name_en": "Amulets"
+    },
+    {
+      "category": "jewelry",
+      "category_id": "CAT01",
+      "subcategory": "other_jewelry",
+      "subcategory_id": "SUB0199",
+      "name_fr": "Autres bijoux",
+      "name_en": "Other jewelry"
+    },
+    {
+      "category": "costumes",
+      "category_id": "CAT02",
+      "subcategory": "female_costume",
+      "subcategory_id": "SUB0201",
+      "name_fr": "Costumes féminins",
+      "name_en": "Female costumes"
+    },
+    {
+      "category": "costumes",
+      "category_id": "CAT02",
+      "subcategory": "male_costume",
+      "subcategory_id": "SUB0202",
+      "name_fr": "Costumes masculins",
+      "name_en": "Male costumes"
+    },
+    {
+      "category": "costumes",
+      "category_id": "CAT02",
+      "subcategory": "headwear",
+      "subcategory_id": "SUB0203",
+      "name_fr": "Coiffures et couvre-chefs",
+      "name_en": "Headwear"
+    },
+    {
+      "category": "costumes",
+      "category_id": "CAT02",
+      "subcategory": "footwear",
+      "subcategory_id": "SUB0204",
+      "name_fr": "Chaussures traditionnelles",
+      "name_en": "Traditional footwear"
+    },
+    {
+      "category": "costumes",
+      "category_id": "CAT02",
+      "subcategory": "accessory",
+      "subcategory_id": "SUB0205",
+      "name_fr": "Accessoires vestimentaires",
+      "name_en": "Clothing accessories"
+    },
+    {
+      "category": "costumes",
+      "category_id": "CAT02",
+      "subcategory": "bridal",
+      "subcategory_id": "SUB0206",
+      "name_fr": "Costumes de mariée",
+      "name_en": "Bridal costumes"
+    },
+    {
+      "category": "costumes",
+      "category_id": "CAT02",
+      "subcategory": "other_costume",
+      "subcategory_id": "SUB0299",
+      "name_fr": "Autres costumes",
+      "name_en": "Other costumes"
+    },
+    {
+      "category": "carpets_textiles",
+      "category_id": "CAT03",
+      "subcategory": "knotted_carpet",
+      "subcategory_id": "SUB0301",
+      "name_fr": "Tapis noués",
+      "name_en": "Knotted carpets"
+    },
+    {
+      "category": "carpets_textiles",
+      "category_id": "CAT03",
+      "subcategory": "mergoum",
+      "subcategory_id": "SUB0302",
+      "name_fr": "Mergoum",
+      "name_en": "Mergoum"
+    },
+    {
+      "category": "carpets_textiles",
+      "category_id": "CAT03",
+      "subcategory": "klim",
+      "subcategory_id": "SUB0303",
+      "name_fr": "Klim",
+      "name_en": "Klim (flat-weave)"
+    },
+    {
+      "category": "carpets_textiles",
+      "category_id": "CAT03",
+      "subcategory": "embroidery",
+      "subcategory_id": "SUB0304",
+      "name_fr": "Broderies",
+      "name_en": "Embroidery"
+    },
+    {
+      "category": "carpets_textiles",
+      "category_id": "CAT03",
+      "subcategory": "woven_textile",
+      "subcategory_id": "SUB0305",
+      "name_fr": "Tissages",
+      "name_en": "Woven textiles"
+    },
+    {
+      "category": "carpets_textiles",
+      "category_id": "CAT03",
+      "subcategory": "blanket",
+      "subcategory_id": "SUB0306",
+      "name_fr": "Couvertures",
+      "name_en": "Blankets"
+    },
+    {
+      "category": "carpets_textiles",
+      "category_id": "CAT03",
+      "subcategory": "other_textile",
+      "subcategory_id": "SUB0399",
+      "name_fr": "Autres textiles",
+      "name_en": "Other textiles"
+    },
+    {
+      "category": "pottery_ceramics",
+      "category_id": "CAT04",
+      "subcategory": "traditional_pottery",
+      "subcategory_id": "SUB0401",
+      "name_fr": "Poterie traditionnelle",
+      "name_en": "Traditional pottery"
+    },
+    {
+      "category": "pottery_ceramics",
+      "category_id": "CAT04",
+      "subcategory": "figurine",
+      "subcategory_id": "SUB0402",
+      "name_fr": "Figurines",
+      "name_en": "Figurines"
+    },
+    {
+      "category": "pottery_ceramics",
+      "category_id": "CAT04",
+      "subcategory": "tile",
+      "subcategory_id": "SUB0403",
+      "name_fr": "Carreaux et zellige",
+      "name_en": "Tiles and zellige"
+    },
+    {
+      "category": "pottery_ceramics",
+      "category_id": "CAT04",
+      "subcategory": "glazed_ceramic",
+      "subcategory_id": "SUB0404",
+      "name_fr": "Céramique émaillée",
+      "name_en": "Glazed ceramics"
+    },
+    {
+      "category": "pottery_ceramics",
+      "category_id": "CAT04",
+      "subcategory": "other_pottery",
+      "subcategory_id": "SUB0499",
+      "name_fr": "Autres poteries",
+      "name_en": "Other pottery"
+    },
+    {
+      "category": "basketry",
+      "category_id": "CAT05",
+      "subcategory": "basket",
+      "subcategory_id": "SUB0501",
+      "name_fr": "Paniers",
+      "name_en": "Baskets"
+    },
+    {
+      "category": "basketry",
+      "category_id": "CAT05",
+      "subcategory": "mat",
+      "subcategory_id": "SUB0502",
+      "name_fr": "Nattes",
+      "name_en": "Mats"
+    },
+    {
+      "category": "basketry",
+      "category_id": "CAT05",
+      "subcategory": "fan",
+      "subcategory_id": "SUB0503",
+      "name_fr": "Éventails",
+      "name_en": "Fans"
+    },
+    {
+      "category": "basketry",
+      "category_id": "CAT05",
+      "subcategory": "other_basketry",
+      "subcategory_id": "SUB0599",
+      "name_fr": "Autres vanneries",
+      "name_en": "Other basketry"
+    },
+    {
+      "category": "leatherwork",
+      "category_id": "CAT06",
+      "subcategory": "bag",
+      "subcategory_id": "SUB0601",
+      "name_fr": "Sacs",
+      "name_en": "Bags"
+    },
+    {
+      "category": "leatherwork",
+      "category_id": "CAT06",
+      "subcategory": "saddle",
+      "subcategory_id": "SUB0602",
+      "name_fr": "Selles et harnachements",
+      "name_en": "Saddles and harnesses"
+    },
+    {
+      "category": "leatherwork",
+      "category_id": "CAT06",
+      "subcategory": "shoe",
+      "subcategory_id": "SUB0603",
+      "name_fr": "Babouches et chaussures",
+      "name_en": "Babouche and shoes"
+    },
+    {
+      "category": "leatherwork",
+      "category_id": "CAT06",
+      "subcategory": "other_leather",
+      "subcategory_id": "SUB0699",
+      "name_fr": "Autres cuirs",
+      "name_en": "Other leatherwork"
+    },
+    {
+      "category": "woodwork",
+      "category_id": "CAT07",
+      "subcategory": "carved_wood",
+      "subcategory_id": "SUB0701",
+      "name_fr": "Bois sculpté",
+      "name_en": "Carved wood"
+    },
+    {
+      "category": "woodwork",
+      "category_id": "CAT07",
+      "subcategory": "turned_wood",
+      "subcategory_id": "SUB0702",
+      "name_fr": "Bois tourné",
+      "name_en": "Turned wood"
+    },
+    {
+      "category": "woodwork",
+      "category_id": "CAT07",
+      "subcategory": "domestic_utensil",
+      "subcategory_id": "SUB0703",
+      "name_fr": "Ustensiles domestiques",
+      "name_en": "Domestic utensils"
+    },
+    {
+      "category": "woodwork",
+      "category_id": "CAT07",
+      "subcategory": "furniture",
+      "subcategory_id": "SUB0704",
+      "name_fr": "Mobilier",
+      "name_en": "Furniture"
+    },
+    {
+      "category": "woodwork",
+      "category_id": "CAT07",
+      "subcategory": "other_wood",
+      "subcategory_id": "SUB0799",
+      "name_fr": "Autres bois",
+      "name_en": "Other woodwork"
+    },
+    {
+      "category": "metalwork",
+      "category_id": "CAT08",
+      "subcategory": "copperware",
+      "subcategory_id": "SUB0801",
+      "name_fr": "Cuivrerie",
+      "name_en": "Copperware"
+    },
+    {
+      "category": "metalwork",
+      "category_id": "CAT08",
+      "subcategory": "ironwork",
+      "subcategory_id": "SUB0802",
+      "name_fr": "Ferronnerie",
+      "name_en": "Ironwork"
+    },
+    {
+      "category": "metalwork",
+      "category_id": "CAT08",
+      "subcategory": "tinware",
+      "subcategory_id": "SUB0803",
+      "name_fr": "Ferblanterie",
+      "name_en": "Tinware"
+    },
+    {
+      "category": "metalwork",
+      "category_id": "CAT08",
+      "subcategory": "other_metal",
+      "subcategory_id": "SUB0899",
+      "name_fr": "Autres métaux",
+      "name_en": "Other metalwork"
+    }
+  ]
+}

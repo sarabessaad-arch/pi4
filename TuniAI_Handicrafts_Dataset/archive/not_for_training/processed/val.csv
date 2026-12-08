@@ -1,0 +1,3 @@
+﻿image_id,craft_id,image_path,category_id,category,subcategory_id,subcategory,object_type,annotation_status,image_quality_status,license_status,split,eval_eligible,record_origin
+IMG_EXT_0016,TC_EXT_0016,raw/downloaded_images/b80d32ce636c50b7.jpg,CAT02,costumes,SUB0202,male_costume,The jebba embroiderer,visually_checked_provisional,valid,cc_by_sa,val,True,wikimedia_commons
+IMG_EXT_0020,TC_EXT_0020,raw/downloaded_images/e93613616a97103a.jpg,CAT02,costumes,SUB0202,male_costume,The Jebba embroiderer 1,visually_checked_provisional,valid,cc_by_sa,val,True,wikimedia_commons

@@ -1,0 +1,338 @@
+[
+  {
+    "priority": "HIGH",
+    "category": "pottery_ceramics",
+    "subcategory": "all",
+    "current_count": 10,
+    "target_additional": 50,
+    "reason": "Category has only 10 records, far below ML viability threshold"
+  },
+  {
+    "priority": "HIGH",
+    "category": "basketry",
+    "subcategory": "all",
+    "current_count": 10,
+    "target_additional": 50,
+    "reason": "Category has only 10 records, far below ML viability threshold"
+  },
+  {
+    "priority": "HIGH",
+    "category": "metalwork",
+    "subcategory": "all",
+    "current_count": 9,
+    "target_additional": 50,
+    "reason": "Category has only 9 records, far below ML viability threshold"
+  },
+  {
+    "priority": "HIGH",
+    "category": "woodwork",
+    "subcategory": "all",
+    "current_count": 7,
+    "target_additional": 50,
+    "reason": "Category has only 7 records, far below ML viability threshold"
+  },
+  {
+    "priority": "HIGH",
+    "category": "leatherwork",
+    "subcategory": "all",
+    "current_count": 6,
+    "target_additional": 50,
+    "reason": "Category has only 6 records, far below ML viability threshold"
+  },
+  {
+    "priority": "HIGH",
+    "category": "leatherwork",
+    "subcategory": "bag",
+    "current_count": 4,
+    "target_additional": 20,
+    "reason": "Subcategory has only 4 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "woodwork",
+    "subcategory": "carved_wood",
+    "current_count": 4,
+    "target_additional": 20,
+    "reason": "Subcategory has only 4 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "costumes",
+    "subcategory": "accessory",
+    "current_count": 4,
+    "target_additional": 20,
+    "reason": "Subcategory has only 4 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "jewelry",
+    "subcategory": "chain",
+    "current_count": 4,
+    "target_additional": 20,
+    "reason": "Subcategory has only 4 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "jewelry",
+    "subcategory": "headpiece",
+    "current_count": 3,
+    "target_additional": 20,
+    "reason": "Subcategory has only 3 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "jewelry",
+    "subcategory": "amulet",
+    "current_count": 3,
+    "target_additional": 20,
+    "reason": "Subcategory has only 3 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "carpets_textiles",
+    "subcategory": "blanket",
+    "current_count": 3,
+    "target_additional": 20,
+    "reason": "Subcategory has only 3 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "woodwork",
+    "subcategory": "domestic_utensil",
+    "current_count": 3,
+    "target_additional": 20,
+    "reason": "Subcategory has only 3 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "pottery_ceramics",
+    "subcategory": "figurine",
+    "current_count": 2,
+    "target_additional": 20,
+    "reason": "Subcategory has only 2 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "carpets_textiles",
+    "subcategory": "knotted_carpet",
+    "current_count": 2,
+    "target_additional": 20,
+    "reason": "Subcategory has only 2 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "basketry",
+    "subcategory": "mat",
+    "current_count": 2,
+    "target_additional": 20,
+    "reason": "Subcategory has only 2 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "pottery_ceramics",
+    "subcategory": "glazed_ceramic",
+    "current_count": 2,
+    "target_additional": 20,
+    "reason": "Subcategory has only 2 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "costumes",
+    "subcategory": "headwear",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "jewelry",
+    "subcategory": "ring",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "jewelry",
+    "subcategory": "ankle_bracelet",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "leatherwork",
+    "subcategory": "shoe",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "metalwork",
+    "subcategory": "ironwork",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "pottery_ceramics",
+    "subcategory": "tile",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "leatherwork",
+    "subcategory": "saddle",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "carpets_textiles",
+    "subcategory": "embroidery",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "HIGH",
+    "category": "basketry",
+    "subcategory": "fan",
+    "current_count": 1,
+    "target_additional": 20,
+    "reason": "Subcategory has only 1 images"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "jewelry",
+    "subcategory": "earring",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Boucles d'oreilles"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "jewelry",
+    "subcategory": "brooch",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Broches"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "jewelry",
+    "subcategory": "pectoral",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Pectoraux"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "jewelry",
+    "subcategory": "diadem",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Diadèmes"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "costumes",
+    "subcategory": "footwear",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Chaussures traditionnelles"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "carpets_textiles",
+    "subcategory": "klim",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Klim"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "carpets_textiles",
+    "subcategory": "other_textile",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Autres textiles"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "pottery_ceramics",
+    "subcategory": "other_pottery",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Autres poteries"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "basketry",
+    "subcategory": "other_basketry",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Autres vanneries"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "leatherwork",
+    "subcategory": "other_leather",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Autres cuirs"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "woodwork",
+    "subcategory": "turned_wood",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Bois tourné"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "woodwork",
+    "subcategory": "furniture",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Mobilier"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "woodwork",
+    "subcategory": "other_wood",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Autres bois"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "metalwork",
+    "subcategory": "tinware",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Ferblanterie"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "metalwork",
+    "subcategory": "other_metal",
+    "current_count": 0,
+    "target_additional": 30,
+    "reason": "No records exist for Autres métaux"
+  },
+  {
+    "priority": "MEDIUM",
+    "category": "all",
+    "subcategory": "all",
+    "current_count": 0,
+    "target_additional": 0,
+    "reason": "Materials missing for 100% of records; techniques for 100%; historical context for 100%"
+  }
+]

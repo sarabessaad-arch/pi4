@@ -1,0 +1,18 @@
+﻿check,passed,detail
+record_count,True,master=268 enriched=268
+craft_ids,True,identifier set
+source_descriptions,True,description_fr_source matches master description_fr
+inventory_paths,True,missing=0
+inventory_images_open,True,opened=268 failed=0
+categories,True,"['basketry', 'carpets_textiles', 'costumes', 'jewelry', 'leatherwork', 'metalwork', 'pottery_ceramics', 'woodwork']"
+subcategories,True,unknown=0
+train_license,True,rows=13 bad=0
+train_paths,True,missing=0
+val_license,True,rows=2 bad=0
+val_paths,True,missing=0
+test_license,True,rows=1 bad=0
+test_paths,True,missing=0
+no_book_images_in_splits,True,book_like_paths=0
+no_path_in_two_splits,True,duplicated_paths=0
+knowledge_base_count,True,lines=268
+utf8_enriched,True,enriched csv read as utf-8

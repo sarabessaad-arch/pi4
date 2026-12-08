@@ -1,0 +1,113 @@
+{
+  "total_records": 268,
+  "total_images": 268,
+  "valid_images": 266,
+  "unique_objects": 267,
+  "categories": {
+    "costumes": {
+      "records": 81,
+      "images": 81,
+      "subcategories": {
+        "female_costume": 27,
+        "male_costume": 18,
+        "bridal": 16,
+        "other_costume": 15,
+        "accessory": 4,
+        "headwear": 1
+      },
+      "unique_regions": 39
+    },
+    "carpets_textiles": {
+      "records": 78,
+      "images": 78,
+      "subcategories": {
+        "woven_textile": 67,
+        "mergoum": 5,
+        "blanket": 3,
+        "knotted_carpet": 2,
+        "embroidery": 1
+      },
+      "unique_regions": 18
+    },
+    "jewelry": {
+      "records": 67,
+      "images": 65,
+      "subcategories": {
+        "necklace": 16,
+        "other_jewelry": 15,
+        "pendant": 11,
+        "bracelet": 7,
+        "fibula": 6,
+        "chain": 4,
+        "headpiece": 3,
+        "amulet": 3,
+        "ankle_bracelet": 1,
+        "ring": 1
+      },
+      "unique_regions": 32
+    },
+    "pottery_ceramics": {
+      "records": 10,
+      "images": 10,
+      "subcategories": {
+        "traditional_pottery": 5,
+        "figurine": 2,
+        "glazed_ceramic": 2,
+        "tile": 1
+      },
+      "unique_regions": 7
+    },
+    "basketry": {
+      "records": 10,
+      "images": 10,
+      "subcategories": {
+        "basket": 7,
+        "mat": 2,
+        "fan": 1
+      },
+      "unique_regions": 6
+    },
+    "metalwork": {
+      "records": 9,
+      "images": 9,
+      "subcategories": {
+        "copperware": 8,
+        "ironwork": 1
+      },
+      "unique_regions": 4
+    },
+    "woodwork": {
+      "records": 7,
+      "images": 7,
+      "subcategories": {
+        "carved_wood": 4,
+        "domestic_utensil": 3
+      },
+      "unique_regions": 5
+    },
+    "leatherwork": {
+      "records": 6,
+      "images": 6,
+      "subcategories": {
+        "bag": 4,
+        "saddle": 1,
+        "shoe": 1
+      },
+      "unique_regions": 4
+    }
+  },
+  "missing_data_pct": {
+    "description_fr": 0.0,
+    "region": 0.0,
+    "materials": 100.0,
+    "techniques": 100.0,
+    "description_en": 100.0,
+    "historical_context": 100.0
+  },
+  "image_resolution": {
+    "min": "105x109",
+    "max": "1528x1536",
+    "mean": "527x570"
+  },
+  "acquisition_plan_items": 42
+}
